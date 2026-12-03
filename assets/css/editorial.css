@@ -79,4 +79,8 @@ body:is(.home-page, .journal-page, .publications-page, .research-page) {
   .journal-page :is(.lead, .room-note, .piece p) { font-size: 18px; }
   .research-page :is(.section-head h2, .project-title h2) { font-size: 34px; }
 }
-.research-ai h1 { max-width: 14ch; text-wrap: wrap; }
+.research-ai h1 { max-width: none; font-size: clamp(60px, 5vw, 72px); text-wrap: wrap; }
+.research-ai .title-phrase { white-space: nowrap; }
+@media (max-width: 760px) {
+  .research-ai h1 { font-size: clamp(36px, 10.5vw, 54px); }
+}
