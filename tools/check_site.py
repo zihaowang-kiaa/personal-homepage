@@ -31,7 +31,7 @@ def main():
     args = parser.parse_args()
     root = args.root.resolve()
     paths = [root / 'index.html', *[root / 'pages' / name for name in (
-        'posts.html', 'high-redshift-black-holes-agns.html',
+        'posts.html', 'publications.html', 'high-redshift-black-holes-agns.html',
         'high-redshift-galaxies-star-formation.html', 'artificial-intelligence-astronomy.html')]]
     pages = {p.resolve(): Page(p) for p in paths}
     issues, checked = [], 0

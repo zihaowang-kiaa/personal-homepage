@@ -6,7 +6,7 @@ Cinema, music, essays, photography, and lecture notes.
 
 I am interested in European cinema and film history, especially the French New Wave.
 
-Favorite directors include Jean-Luc Godard, Theo Angelopoulos, Andrei Tarkovsky, Denis Villeneuve, and Martin Scorsese.
+Favorite directors include Jean-Luc Godard, Theo Angelopoulos, Andrei Tarkovsky, Denis Villeneuve, Martin Scorsese, and Woody Allen.
 
 - Jean-Luc Godard: https://mp.weixin.qq.com/s/I6Xo-brK2xpNoHSF5OMtHA
 - Ingmar Bergman: https://mp.weixin.qq.com/s/m4QbQFYOqTBRORcvA1hBSA
@@ -27,6 +27,8 @@ Favorite music makers include Frank Ocean, Lauryn Hill, Kanye West, Tyler, the C
 - Untitled 01: https://mp.weixin.qq.com/s/g4pQfA47IGtuH1JtKqNDVQ
 
 ## Photography Albums
+
+My photographs are partly shaped by Theo Angelopoulos and Andrei Tarkovsky: low fidelity, muted colour, a vintage sense of distance. Other times, I try the opposite.
 
 Album order:
 

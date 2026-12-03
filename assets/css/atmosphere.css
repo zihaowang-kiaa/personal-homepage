@@ -1,0 +1,18 @@
+html { scroll-behavior: auto; }
+:root { --phosphor: #b6c9f3; }
+.stage-status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.proximity-figure video { width: 100%; display: block; aspect-ratio: 16 / 9; object-fit: contain; background: #08090a; }
+.research-galaxies .hero-ticker { grid-template-columns: 1fr; }
+.research-galaxies .route-grid { grid-template-columns: 1fr; max-width: 780px; }
+.nav-links [aria-current="page"] { color: var(--phosphor); }
+.nav-project-options small { display: none; }
+.nav-project-options a { grid-template-columns: 1fr; }

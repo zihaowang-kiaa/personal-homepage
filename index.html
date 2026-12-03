@@ -64,16 +64,16 @@
         "email": "mailto:zihaowang25@stu.pku.edu.cn",
         "sameAs": [
           "https://orcid.org/0009-0007-4590-6550",
-          "https://ui.adsabs.harvard.edu/public-libraries/KrWPK55_RIi-0et1K3-kDQ",
+          "https://scixplorer.org/public-libraries/KrWPK55_RIi-0et1K3-kDQ",
           "https://astro.pku.edu.cn/"
         ]
       }
     </script>
-    <link rel="stylesheet" href="assets/css/site.css" />
-    <link rel="stylesheet" href="assets/css/home.css?v=20260906-original-lines" />
-    <link rel="stylesheet" href="assets/css/home-parallax.css?v=20261017-rooms" />
+    <link rel="stylesheet" href="assets/css/site.css?v=20261203-composed" />
+    <link rel="stylesheet" href="assets/css/home.css?v=20261203-composed" />
+    <link rel="stylesheet" href="assets/css/atmosphere.css?v=20261203-composed" />
   </head>
-  <body>
+  <body class="home-page">
     <a class="skip-link" href="#about-me">Skip to content</a>
 
     <nav class="site-nav" aria-label="Primary navigation">
@@ -89,7 +89,7 @@
       <div class="nav-links" id="primary-links">
         <a href="#about-me">About me</a>
         <details class="nav-projects">
-          <summary>Research Projects</summary>
+          <summary>Research</summary>
           <div class="nav-project-options">
             <a href="pages/high-redshift-black-holes-agns.html">
               <small>01</small>
@@ -105,7 +105,7 @@
             </a>
           </div>
         </details>
-        <a href="#publications">Publications</a>
+        <a href="pages/publications.html">Publications</a>
         <a href="pages/posts.html">Posts &amp; Photos</a>
         <a href="docs/cv/Zihao_2026.pdf">CV</a>
         <a href="#contact">Contact</a>
@@ -116,17 +116,26 @@
       <section
         class="hero"
         aria-labelledby="home-title"
-        data-parallax-scene="hero"
       >
+        <svg class="effect-definitions" width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">
+          <defs>
+            <filter id="blue-phosphor" color-interpolation-filters="sRGB">
+              <feColorMatrix type="saturate" values="0" />
+              <feComponentTransfer>
+                <feFuncR type="table" tableValues="0 0 .015 .16 .84" />
+                <feFuncG type="table" tableValues="0 .035 .18 .42 .9" />
+                <feFuncB type="table" tableValues=".015 .3 .66 .95 1" />
+              </feComponentTransfer>
+            </filter>
+          </defs>
+        </svg>
         <div
           class="home-stage"
           id="home-stage"
           aria-label="Interactive homepage stage"
         >
           <img
-            class="stage-video parallax-layer"
-            data-parallax-depth="0.24"
-            data-parallax-limit="120"
+            class="stage-video"
             src="assets/images/collage/bgfirst.webp"
             alt=""
             aria-hidden="true"
@@ -134,23 +143,18 @@
             fetchpriority="high"
           />
           <img
-            class="stage-ground parallax-layer"
-            data-parallax-depth="-0.1"
-            data-parallax-limit="64"
+            class="stage-ground"
             src="assets/images/collage/wide.webp"
             alt=""
             aria-hidden="true"
           />
           <a
-            class="stage-prop house parallax-layer"
-            data-parallax-depth="-0.045"
-            data-parallax-limit="32"
+            class="stage-prop house"
             href="#about-me"
             data-x="28%"
             data-y="70%"
             data-alt-src="assets/images/collage/judge-house-after.webp"
             data-drop-label="Home opened"
-            data-room-note="Home: biography and contact information."
             aria-label="Open home"
           >
             <img
@@ -161,15 +165,12 @@
             <span class="stage-label">Home</span>
           </a>
           <a
-            class="stage-prop door parallax-layer"
-            data-parallax-depth="0.075"
-            data-parallax-limit="48"
+            class="stage-prop door"
             href="#projects"
             data-x="54%"
             data-y="24%"
             data-alt-src="assets/images/collage/door-open.webp"
             data-drop-label="Working rooms open"
-            data-room-note="Research: high-redshift black holes, AGNs, galaxies, and simulations."
             aria-label="Open research projects"
           >
             <img
@@ -177,18 +178,16 @@
               alt=""
               draggable="false"
             />
+            <img class="stage-afterimage" src="assets/images/collage/door-open.webp" alt="" aria-hidden="true" draggable="false" />
             <span class="stage-label">Research projects</span>
           </a>
           <a
-            class="stage-prop ruin parallax-layer"
-            data-parallax-depth="-0.075"
-            data-parallax-limit="48"
+            class="stage-prop ruin"
             href="pages/posts.html"
             data-x="78%"
             data-y="68%"
             data-alt-src="assets/images/collage/judge-ruin-after.webp"
             data-drop-label="Garden awake"
-            data-room-note="Posts: cinema, music, essays, photographs, and notes."
             aria-label="Open posts page"
           >
             <img
@@ -199,15 +198,12 @@
             <span class="stage-label">Posts</span>
           </a>
           <a
-            class="stage-prop cv parallax-layer"
-            data-parallax-depth="0.12"
-            data-parallax-limit="64"
+            class="stage-prop cv"
             href="docs/cv/Zihao_2026.pdf"
             data-x="70%"
             data-y="28%"
             data-alt-src="assets/images/collage/bauhaus3.webp"
             data-drop-label="CV selected"
-            data-room-note="CV: education, publications, talks, and experience."
             aria-label="Open CV"
           >
             <img
@@ -223,7 +219,7 @@
             aria-label="Explore the working rooms; or drag this figure to a room"
           >
             <img
-              src="assets/images/collage/talkwoman-drag.webp"
+              src="assets/images/collage/flash-figure.png"
               alt=""
               draggable="false"
             />
@@ -242,22 +238,20 @@
               >
             </h1>
             <p class="lead">
-              I am Zihao (Matthew) Wang, a Ph.D. student in
-              astronomy at
+              I study how early galaxies and black holes grow. Astronomy
+              Ph.D. student at
               <a
                 href="https://astro.pku.edu.cn/"
                 target="_blank"
                 rel="noopener noreferrer"
                 >Peking University</a
-              >, affiliated with KIAA, supervised by
+              > / KIAA, supervised by
               <a
                 href="https://inayoshi0328.wixsite.com/kohei-inayoshi"
                 target="_blank"
                 rel="noopener noreferrer"
                 >Prof. Kohei Inayoshi</a
-              >. I study the interactions between stars, galaxies,
-              and supermassive black holes in the first billion years of our
-              Universe.
+              >.
             </p>
             <div class="hero-actions">
               <a class="text-link" href="#projects"
@@ -267,21 +261,6 @@
               >
             </div>
           </div>
-        </div>
-        <button
-          class="parallax-control"
-          type="button"
-          aria-label="Scroll parallax"
-          aria-pressed="true"
-          hidden
-        >
-          Scroll depth <span data-parallax-state>On</span>
-        </button>
-        <div class="hero-bottom">
-          <span>HOME</span
-          ><a href="#about-me"
-            >About me <span aria-hidden="true">↓</span></a
-          >
         </div>
 
         <div class="stage-status" aria-live="polite" aria-atomic="true">
@@ -294,7 +273,7 @@
       <section id="about-me" aria-labelledby="about-me-title">
         <div class="section-inner">
           <div class="section-head">
-            <p class="section-kicker">01 / Front room</p>
+
             <h2 class="section-title" id="about-me-title">About me</h2>
           </div>
 
@@ -312,25 +291,21 @@
             </div>
             <div class="bio-copy">
               <p>
-                I'm Zihao (Matthew) Wang, a Ph.D. student at
-                the Department of Astronomy, School of Physics & Kavli Institute
-                for Astronomy and Astrophysics (KIAA),
+                I'm Zihao (Matthew) Wang, a Ph.D. student in astronomy at
                 <a
                   href="https://astro.pku.edu.cn/"
                   target="_blank"
                   rel="noopener noreferrer"
                   >Peking University</a
-                >, supervised by
+                > and the Kavli Institute for Astronomy and Astrophysics
+                (KIAA), supervised by
                 <a
                   href="https://inayoshi0328.wixsite.com/kohei-inayoshi"
                   target="_blank"
                   rel="noopener noreferrer"
                   >Prof. Kohei Inayoshi</a
-                >.
-              </p>
-              <p>
-                Previously, I was a visiting intern student at MIT. Before
-                moving to PKU, I earned my Bachelor's degree from the
+                >. Previously, I was a visiting intern at MIT and earned my
+                bachelor's degree from the
                 <a
                   href="https://astronomy.nju.edu.cn/EN/index.html"
                   target="_blank"
@@ -339,72 +314,27 @@
                   University</a
                 >.
               </p>
-              <p class="about-lede">
-                I study the formation of the first stars, galaxies, and
-                supermassive black holes, and how their early histories become
-                visible in the era of James Webb Space Telescope (JWST).
-              </p>
               <p>
-                My current focus is the formation and evolution of high-redshift
-                AGNs and galaxies. To study this, I combine numerical
-                simulations, analytical models, and machine learning, and work
-                through a growing set of linked questions: (i) what drives the
-                rapid growth of BH and the connection to the newly-discovered
-                population, the Little Red Dots (LRDs); (ii) what drives the
-                rapid growth of high-z galaxies and how the BH reshape the host;
-                (iii) Their observational imprints and diagnostics in the era of
-                JWST.
+                My research follows stars, galaxies, and supermassive black
+                holes through the first billion years of the Universe. I combine
+                numerical simulations, analytical models, and machine learning
+                to understand their growth and the signatures we can observe
+                with the James Webb Space Telescope.
               </p>
-              <div class="note-strip" aria-label="Research keywords">
-                <span>Little Red Dots</span>
-                <span>AGN accretion histories</span>
-                <span>JWST</span>
-                <span>High-redshift galaxies</span>
-                <span>Supermassive black hole</span>
-                <span>Machine learning</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
 
-      <section class="cosmic-depth" aria-labelledby="cosmic-depth-title">
-        <div class="cosmic-depth-sticky">
-          <div class="cosmic-depth-art" aria-hidden="true">
-            <div class="passage-floor"></div>
-            <div class="passage-window"></div>
-            <img class="passage-house" src="assets/images/collage/judge-house.webp" alt="" loading="lazy" decoding="async" />
-            <div class="passage-frame passage-far"></div>
-            <div class="passage-frame passage-mid"></div>
-            <div class="passage-frame passage-near"></div>
-            <img class="passage-ruin" src="assets/images/collage/ruin.webp" alt="" loading="lazy" decoding="async" />
-          </div>
-          <div class="cosmic-depth-content">
-            <p class="cosmic-depth-kicker">Research</p>
-            <h2 id="cosmic-depth-title">Cosmic dawn</h2>
-            <p class="cosmic-depth-lead">
-              First galaxies. Growing black holes.
-            </p>
-            <div class="cosmic-depth-links">
-              <a href="pages/high-redshift-galaxies-star-formation.html"
-                >Galaxy formation <span aria-hidden="true">↗</span></a
-              >
-              <a href="pages/high-redshift-black-holes-agns.html"
-                >Black hole growth <span aria-hidden="true">↗</span></a
-              >
             </div>
           </div>
-          <div class="cosmic-depth-track" aria-hidden="true"><span></span></div>
         </div>
       </section>
 
       <section id="projects" aria-labelledby="projects-title">
         <div class="section-inner">
           <div class="section-head">
-            <p class="section-kicker">02 / Working rooms</p>
+
             <h2 class="section-title" id="projects-title">
-              Open questions
+              Research
             </h2>
+            <a class="section-more" href="pages/publications.html">Publications</a>
           </div>
 
           <div class="research-grid">
@@ -416,16 +346,12 @@
               <div
                 class="tile-visual"
                 aria-hidden="true"
-                data-parallax-scene="image"
-                data-parallax-depth="0.24"
-                data-parallax-limit="64"
               ></div>
               <div class="tile-body">
-                <div class="index">01</div>
-                <h3>High-redshift black holes and AGNs</h3>
+                <h3>Black holes &amp; AGNs</h3>
                 <p>
-                  Little Red Dots, black hole seeding, black hole envelope, and
-                  LUMINA projects.
+                  From black hole seeds and Little Red Dots to AGN proximity
+                  zones in LUMINA.
                 </p>
               </div>
             </a>
@@ -437,16 +363,12 @@
               <div
                 class="tile-visual"
                 aria-hidden="true"
-                data-parallax-scene="image"
-                data-parallax-depth="0.28"
-                data-parallax-limit="72"
               ></div>
               <div class="tile-body">
-                <div class="index">02</div>
-                <h3>High-redshift galaxies and star formation</h3>
+                <h3>The first galaxies</h3>
                 <p>
-                  Galaxy at the Epoch of Reionization, cosmic star formation,
-                  and Thesan-Zoom projects.
+                  Exploring how galaxies form during reionization with
+                  THESAN-ZOOM.
                 </p>
               </div>
             </a>
@@ -458,256 +380,12 @@
               <div
                 class="tile-visual"
                 aria-hidden="true"
-                data-parallax-scene="image"
-                data-parallax-depth="0.21"
-                data-parallax-limit="60"
               ></div>
               <div class="tile-body">
-                <div class="index">03</div>
-                <h3>Artificial Intelligence for astronomy</h3>
-                <p>Machine-learning methods for astronomical surveys.</p>
+                <h3>Machine learning</h3>
+                <p>Developing methods to interpret astronomical surveys.</p>
               </div>
             </a>
-          </div>
-        </div>
-      </section>
-
-      <section id="publications" aria-labelledby="publications-title">
-        <div class="section-inner">
-          <div class="section-head">
-            <p class="section-kicker">03 / Reading table</p>
-            <h2 class="section-title" id="publications-title">
-              Publications
-            </h2>
-          </div>
-
-          <div class="pub-group">
-            <h3 class="pub-group-title">First-author publications</h3>
-            <div class="pub-list">
-              <article class="publication">
-                <time datetime="2026-10">Oct 2026</time>
-                <div>
-                  <h3>
-                    <a
-                      href="https://arxiv.org/abs/2610.20709"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      >How Little Red Dots Turn Blue: Evolution of
-                      Kelvin-Helmholtz Contracting Black Hole Envelopes and
-                      Observational Diagnostics</a
-                    >
-                  </h3>
-                  <p class="authors">
-                    Authors: <span class="me">Zihao Wang</span>, Kohei Inayoshi
-                  </p>
-                  <p class="venue">arXiv e-prints, October 2026</p>
-                  <p>
-                    Envelope contraction connects Little Red Dots to Little
-                    Blue Dots over 5–50 Myr, with observable signatures of
-                    black-hole feedback.
-                  </p>
-                </div>
-              </article>
-              <article class="publication">
-                <time datetime="2026-08">Aug 2026</time>
-                <div>
-                  <h3>
-                    <a
-                      href="https://arxiv.org/abs/2608.19308"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      >The THESAN-ZOOM project: clumpiness of high-redshift
-                      galaxies and its connection to bursty star formation</a
-                    >
-                  </h3>
-                  <p class="authors">
-                    Authors: <span class="me">Zihao Wang</span>, Xuejian Shen,
-                    Rahul Kannan, Ewald Puchwein, Aaron Smith, Josh Borrow,
-                    Enrico Garaldi, Laura Keating, Mark Vogelsberger, Oliver
-                    Zier, William McClymont, Sandro Tacchella, Fangzhou Jiang,
-                    Hui Li, Lars Hernquist
-                  </p>
-                  <p class="venue">arXiv e-prints, August 2026</p>
-                  <p>
-                    Connecting galaxy clumpiness to stellar feedback and bursty
-                    star formation.
-                  </p>
-                </div>
-              </article>
-              <article class="publication">
-                <time datetime="2026-03">Mar 2026</time>
-                <div>
-                  <h3>
-                    <a
-                      href="https://ui.adsabs.harvard.edu/#abs/2026arXiv260315736W/abstract"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      >Halo assembly bias in the early Universe: a clustering
-                      probe of the origin of the Little Red Dots</a
-                    >
-                  </h3>
-                  <p class="authors">
-                    Authors: <span class="me">Zihao Wang</span>, Fangzhou Jiang,
-                    Haonan Zheng, Xuejian Shen, Zixiang Jia, Luis C. Ho, Kohei
-                    Inayoshi, Linhua Jiang
-                  </p>
-                  <p class="venue">Monthly Notices of the Royal Astronomical Society, accepted</p>
-                  <p>
-                    Large-scale environments of Little Red Dots as clues to
-                    their seeding mechanisms.
-                  </p>
-                </div>
-              </article>
-              <article class="publication">
-                <time datetime="2026-02">Feb 2026</time>
-                <div>
-                  <h3>
-                    <a
-                      href="https://ui.adsabs.harvard.edu/abs/2026A%26A...706A.277W/abstract"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      >SHAPE: I. A SOM-SED hybrid approach for efficient galaxy
-                      parameter estimation leveraging JWST</a
-                    >
-                  </h3>
-                  <p class="authors">
-                    Authors: <span class="me">Zihao Wang</span>, Tao Wang, Ke
-                    Xu, Hanwen Sun, Ruining Tian, Qi Hao
-                  </p>
-                  <p class="venue">
-                    Astronomy &amp; Astrophysics, February 2026
-                  </p>
-                  <p>
-                    A JWST-calibrated method for efficient galaxy parameter
-                    estimation across photometric systems.
-                  </p>
-                </div>
-              </article>
-              <article class="publication">
-                <time datetime="2025-12">Dec 2025</time>
-                <div>
-                  <h3>
-                    <a
-                      href="https://ui.adsabs.harvard.edu/abs/2025MNRAS.544.2675W/abstract"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      >The THESAN-ZOOM project: star formation efficiency from
-                      giant molecular clouds to galactic scale in high-redshift
-                      starbursts</a
-                    >
-                  </h3>
-                  <p class="authors">
-                    Authors: <span class="me">Zihao Wang</span>, Xuejian Shen,
-                    Mark Vogelsberger, Hui Li, Rahul Kannan, Ewald Puchwein,
-                    Aaron Smith, Josh Borrow, Enrico Garaldi, Laura Keating,
-                    Oliver Zier, William McClymont, Sandro Tacchella, Yang Ni,
-                    Lars Hernquist
-                  </p>
-                  <p class="venue">
-                    Monthly Notices of the Royal Astronomical Society, December
-                    2025
-                  </p>
-                  <p>
-                    Connecting galaxy-scale and cloud-scale star formation
-                    efficiencies in high-redshift starbursts.
-                  </p>
-                </div>
-              </article>
-            </div>
-          </div>
-
-          <div class="pub-group">
-            <h3 class="pub-group-title">Other publications</h3>
-            <div class="pub-list">
-              <article class="publication">
-                <time datetime="2026-07">Jul 2026</time>
-                <div>
-                  <h3>
-                    <a
-                      href="https://arxiv.org/abs/2607.05509"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      >Globular cluster abundance patterns inherited from giant
-                      molecular clouds</a
-                    >
-                  </h3>
-                  <p class="authors">
-                    Authors: William McClymont, Vasily Belokurov, Sandro
-                    Tacchella, Rahul Kannan, Aaron Smith, Ewald Puchwein, Enrico
-                    Garaldi, Mark Vogelsberger, Stephanie Monty, Josh Borrow,
-                    Laura Keating, Xuejian Shen,
-                    <span class="me">Zihao Wang</span>, Oliver Zier, Changhyun
-                    Cho, Yuki Isobe, Xihan Ji, Roberto Maiolino, Giulia Pruto
-                  </p>
-                  <p class="venue">arXiv e-prints, July 2026</p>
-                  <p>
-                    Globular-cluster-like light-element abundance patterns
-                    inherited from chemically structured giant molecular clouds
-                    in high-redshift galaxies.
-                  </p>
-                </div>
-              </article>
-              <article class="publication">
-                <time datetime="2026-05">May 2026</time>
-                <div>
-                  <h3>
-                    <a
-                      href="https://ui.adsabs.harvard.edu/abs/2026MNRAS.548ag016M/abstract"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      >The THESAN-ZOOM project: mystery N/O more - uncovering
-                      the origin of peculiar chemical abundances and a
-                      not-so-fundamental metallicity relation at 3 &lt; z &lt;
-                      12</a
-                    >
-                  </h3>
-                  <p class="authors">
-                    Authors: William McClymont, Sandro Tacchella, Aaron Smith,
-                    Rahul Kannan, Enrico Garaldi, Ewald Puchwein, Yuki Isobe,
-                    Xihan Ji, Xuejian Shen, <span class="me">Zihao Wang</span>,
-                    Vasily Belokurov, Josh Borrow, Francesco D'Eugenio, Laura
-                    Keating, Roberto Maiolino, Stephanie Monty, Mark
-                    Vogelsberger, Oliver Zier
-                  </p>
-                  <p class="venue">
-                    Monthly Notices of the Royal Astronomical Society, May 2026
-                  </p>
-                  <p>
-                    Chemical abundance evolution in THESAN-ZOOM, including
-                    nitrogen-rich galaxies and high-redshift metallicity
-                    relations.
-                  </p>
-                </div>
-              </article>
-              <article class="publication">
-                <time datetime="2026-02">Feb 2026</time>
-                <div>
-                  <h3>
-                    <a
-                      href="https://ui.adsabs.harvard.edu/abs/2026MNRAS.545f2119S/abstract"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      >The THESAN-ZOOM project: star formation efficiencies in
-                      high-redshift galaxies</a
-                    >
-                  </h3>
-                  <p class="authors">
-                    Authors: Xuejian Shen, Rahul Kannan, Ewald Puchwein, Aaron
-                    Smith, Mark Vogelsberger, Josh Borrow, Enrico Garaldi, Laura
-                    Keating, Oliver Zier, William McClymont, Sandro Tacchella,
-                    <span class="me">Zihao Wang</span>, Lars Hernquist
-                  </p>
-                  <p class="venue">
-                    Monthly Notices of the Royal Astronomical Society, February
-                    2026
-                  </p>
-                  <p>
-                    High-redshift star formation efficiencies and their
-                    connection to UV-bright galaxies at early times.
-                  </p>
-                </div>
-              </article>
-            </div>
           </div>
         </div>
       </section>
@@ -715,9 +393,9 @@
       <section id="posts" aria-labelledby="posts-title">
         <div class="section-inner">
           <div class="section-head">
-            <p class="section-kicker">04 / Garden</p>
+
             <h2 class="section-title" id="posts-title">
-              Beyond telescope
+              Posts &amp; photos
             </h2>
           </div>
 
@@ -725,9 +403,6 @@
             <article class="post-item has-cover">
               <div
                 class="post-cover"
-                data-parallax-scene="image"
-                data-parallax-depth="0.24"
-                data-parallax-limit="64"
                 style="
                   background-image: url(&quot;assets/images/journal/godard.webp&quot;);
                 "
@@ -749,9 +424,6 @@
             <article class="post-item has-cover">
               <div
                 class="post-cover"
-                data-parallax-scene="image"
-                data-parallax-depth="0.29"
-                data-parallax-limit="72"
                 style="
                   background-image: url(&quot;assets/images/journal/bergman-reviews.webp&quot;);
                 "
@@ -773,9 +445,6 @@
             <article class="post-item has-cover">
               <div
                 class="post-cover"
-                data-parallax-scene="image"
-                data-parallax-depth="0.22"
-                data-parallax-limit="60"
                 style="
                   background-image: url(&quot;assets/images/journal/button.webp&quot;);
                 "
@@ -806,17 +475,11 @@
       <section id="contact" aria-labelledby="contact-title">
         <div class="section-inner">
           <div class="section-head">
-            <p class="section-kicker">05 / Mailbox</p>
+
             <h2 class="section-title" id="contact-title">Contact</h2>
           </div>
 
           <div class="contact-band">
-            <p>
-              Feel free to reach out if you are working around high-redshift
-              galaxies, black holes, Little Red Dots, AGN accretion histories,
-              machine learning for astronomy, or if the film and photography
-              side of this site resonates with you.
-            </p>
             <div class="contact-links">
               <a class="text-link" href="mailto:zihaowang25@stu.pku.edu.cn"
                 >zihaowang25@stu.pku.edu.cn ↗</a
@@ -824,10 +487,10 @@
               <a class="text-link" href="docs/cv/Zihao_2026.pdf">CV</a>
               <a
                 class="text-link"
-                href="https://ui.adsabs.harvard.edu/public-libraries/KrWPK55_RIi-0et1K3-kDQ"
+                href="https://scixplorer.org/public-libraries/KrWPK55_RIi-0et1K3-kDQ"
                 target="_blank"
                 rel="noopener noreferrer"
-                >NASA ADS</a
+                >SciXplorer</a
               >
               <a
                 class="text-link"
@@ -844,18 +507,16 @@
 
     <footer>
       <div class="footer-inner">
-        <span>Zihao Wang / homepage</span>
+        <span>Zihao Wang</span>
         <span
-          >Astronomy ·
-          <span id="year">2026</span></span
+          ><span id="year">2026</span></span
         >
       </div>
     </footer>
 
-    <script src="assets/js/site.js" defer></script>
-    <script src="assets/js/home.js" defer></script>
-    <script src="assets/js/home-parallax.js?v=20260913" defer></script>
-    <script src="assets/js/cosmic-depth.js?v=20261017-rooms" defer></script>
-    <script type="text/javascript" id="c_n_script" src="assets/js/background-lines.js?v=original" color="255,255,255" opacity="0.18" count="120" zindex="-1"></script>
+    <script src="assets/js/site.js?v=20261203-composed" defer></script>
+    <script src="assets/js/home.js?v=20261203-composed" defer></script>
+
+    <script type="text/javascript" id="c_n_script" src="assets/js/background-lines.js?v=20261203-composed" color="143,163,205" opacity="0.13" count="65" zindex="-1"></script>
   </body>
 </html>

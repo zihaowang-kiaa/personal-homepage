@@ -1,5 +1,7 @@
 const hero = document.querySelector(".hero");
 const stage = document.getElementById("home-stage");
+const backgroundCanvas = document.querySelector('canvas[id^="c_n"]');
+if (stage && backgroundCanvas) stage.append(backgroundCanvas);
 const stageDragger = document.querySelector(".stage-dragger");
 const stageStatus = document.querySelector(".stage-status");
 const stageDragStatus = document.getElementById("stage-drag-status");
@@ -265,7 +267,8 @@ document.querySelectorAll("a[href]").forEach((link) => {
   link.target = "_blank";
   link.rel = "noopener noreferrer";
 });
-document.getElementById("year").textContent = new Date().getFullYear();
+const year = document.getElementById("year");
+if (year) year.textContent = new Date().getFullYear();
 
 const menuButton = document.querySelector(".menu-toggle");
 const navLinks = document.querySelector(".nav-links");
@@ -298,3 +301,11 @@ document.addEventListener("click", (event) => {
     if (!menu.contains(event.target)) menu.open = false;
   });
 });
+
+if (!document.body.classList.contains('publications-page')) {
+  const followPublicationBookmark = () => {
+    if (location.hash === '#publications') location.replace(new URL('pages/publications.html', location.href));
+  };
+  followPublicationBookmark();
+  addEventListener('hashchange', followPublicationBookmark);
+}

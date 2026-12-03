@@ -4,7 +4,11 @@ title: Zihao Wang homepage
 
 # Homepage Content
 
-The homepage is designed as the front room of a small house: clear academic navigation on top, with a warmer room-like structure underneath.
+The homepage is the front room of a small house, with direct academic navigation and an architectural collage.
+
+The current composition uses a near-black background and restrained Helvetica typography. Original house, ruin, door, ground, and magazine cutouts have revised scale and contrast. A blue phosphor tone map on the door and a small generated white figure concentrate the light. The background-line script is confined to the homepage stage and uses 65 points, cool blue-grey `143,163,205`, and opacity `0.13`. Content follows ordinary document flow. Cosmic dawn, pointer lighting, scrolling parallax, and homepage video are absent. Publications have a separate page at `pages/publications.html`.
+
+Ordinary image previews may be cropped; quantitative figures and scientific movies keep their complete frame and original labels. Source photographs, figures, movies, and earlier collage assets remain preserved. See [design notes](../docs/design-notes.md) and [the flash-figure provenance record](../docs/media/flash-figure.md).
 
 ## Navigation
 
@@ -19,41 +23,35 @@ The homepage is designed as the front room of a small house: clear academic navi
 
 Zihao Wang
 
-I am Zihao (Matthew) Wang, a Ph.D. student in astronomy at Peking University, supervised by Prof. Kohei Inayoshi. I study how the first stars, galaxies, and supermassive black holes formed in the JWST era.
+I study how early galaxies and black holes grow. Astronomy Ph.D. student at Peking University / KIAA, supervised by Prof. Kohei Inayoshi.
 
 ## About Me
 
-I'm Zihao (Matthew) Wang, a Ph.D. student at the Department of Astronomy, School of Physics & Kavli Institute for Astronomy and Astrophysics, Peking University, supervised by Prof. Kohei Inayoshi.
+I'm Zihao (Matthew) Wang, a Ph.D. student in astronomy at Peking University and the Kavli Institute for Astronomy and Astrophysics (KIAA), supervised by Prof. Kohei Inayoshi. Previously, I was a visiting intern at MIT and earned my bachelor's degree from the School of Astronomy & Space Science, Nanjing University.
 
-Previously, I was a visiting student at MIT. Before moving to PKU, I earned my Bachelor's degree from the School of Astronomy & Space Science, Nanjing University.
+My research follows stars, galaxies, and supermassive black holes through the first billion years of the Universe. I combine numerical simulations, analytical models, and machine learning to understand their growth and the signatures we can observe with the James Webb Space Telescope.
 
-I study the formation of the first stars, galaxies, and supermassive black holes, and how their early histories become visible in the era of JWST.
+## Research
 
-My current focus is the formation and evolution of high-redshift AGNs and galaxies. In the black-hole and AGN direction, I work through a growing set of linked questions: the life of Little Red Dots, black-hole envelopes and nuclear transitions, and AGN accretion histories in radiation-hydrodynamics simulations. I am interested in why the first luminous structures appeared so early, how black holes and galaxies grew together, and how compact JWST sources and AGN environments can be used as physical diagnostics.
+### Black holes & AGNs
 
-I combine numerical simulations, analytical models, and machine learning.
+From black hole seeds and Little Red Dots to AGN proximity zones in LUMINA.
 
-## Open questions
+### The first galaxies
 
-### High-redshift black holes and AGNs
+Exploring how galaxies form during reionization with THESAN-ZOOM.
 
-Little Red Dots, black-hole envelopes, and accretion histories in simulations as a growing research program.
+### Machine learning
 
-### High-redshift galaxies and star formation
+Developing methods to interpret astronomical surveys.
 
-Accelerated and bursty birth histories of the first stars and galaxies, shaped by feedback and compact gas.
-
-### Artificial Intelligence for astronomy
-
-Machine-learning routes through deep-field surveys, high-dimensional SEDs, and galaxy parameter spaces.
-
-## Beyond telescope
+## Posts & photos
 
 Cinema, music, essays, astronomy notes, and photography live on the posts page. The homepage keeps a compact preview with Jean-Luc Godard, Ingmar Bergman, and NJU Astro Notes.
 
 ## Links
 
-- ORCID: https://orcid.org/my-orcid?orcid=0009-0007-4590-6550
-- NASA ADS: https://ui.adsabs.harvard.edu/public-libraries/KrWPK55_RIi-0et1K3-kDQ
+- ORCID: https://orcid.org/0009-0007-4590-6550
+- SciXplorer: https://scixplorer.org/public-libraries/KrWPK55_RIi-0et1K3-kDQ
 - Email: zihaowang25@stu.pku.edu.cn
 - CV: docs/cv/Zihao_2026.pdf

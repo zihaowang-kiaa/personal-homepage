@@ -31,8 +31,9 @@
       content="https://zihaowang-kiaa.github.io/personal-homepage/assets/images/research/bh-star-to-agn-realistic-poster.png"
     />
     <link rel="icon" href="data:," />
-    <link rel="stylesheet" href="../assets/css/site.css" />
-    <link rel="stylesheet" href="../assets/css/research.css?v=20260908-media" />
+    <link rel="stylesheet" href="../assets/css/site.css?v=20261203-composed" />
+    <link rel="stylesheet" href="../assets/css/research.css?v=20261203-composed" />
+    <link rel="stylesheet" href="../assets/css/atmosphere.css?v=20261203-composed" />
   </head>
   <body class="research-page research-black-holes">
     <a class="skip-link" href="#main">Skip to content</a>
@@ -101,6 +102,7 @@
             aria-label="Black-hole envelope evolution artwork"
           >
             <video
+              data-ambient
               controls
               src="../assets/videos/bh-star-to-agn-red-to-blue-20s.mp4"
               poster="../assets/images/research/bh-star-to-agn-red-to-blue-poster.png"
@@ -170,7 +172,7 @@
                 origin and evolution especially puzzling.
               </p>
             </div>
-            <span class="status-chip">Active program</span>
+
           </div>
 
           <div class="work-grid">
@@ -281,7 +283,7 @@
                 Reionization.
               </p>
             </div>
-            <span class="status-chip">Developing</span>
+
           </div>
 
           <div class="simulation-grid">
@@ -294,23 +296,7 @@
               <p class="authors">
                 Author list: <strong>Zihao Wang</strong>, Xuejian Shen
               </p>
-              <figure class="proximity-figure">
-                <a
-                  href="../assets/images/research/proximity-zones-z6-art.png"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="Open the full-size artistic rendering of the proximity-zone maps"
-                >
-                  <img
-                    src="../assets/images/research/proximity-zones-z6-art-preview.webp"
-                    width="1254"
-                    height="1254"
-                    loading="lazy"
-                    decoding="async"
-                    alt="Artistic rendering of the four simulation maps: filamentary gas density, temperature, and hydrogen and helium ionization structure at redshift approximately 6. This illustration is not a quantitative data plot."
-                  />
-                </a>
-              </figure>
+              <figure class="proximity-figure"><video data-ambient controls autoplay loop muted playsinline preload="metadata" poster="../assets/images/research/lumina-agn-poster.webp" aria-label="LUMINA simulation of cosmic gas and AGN ionization"><source src="../assets/videos/lumina-agn-3d-web.mp4" type="video/mp4"></video></figure>
               <p>
                 AGN proximity zones probe both the ionization state of the
                 intergalactic medium and the recent growth history of SMBHs, but
@@ -344,7 +330,7 @@
 
     <footer>Zihao Wang / High-redshift black holes and AGNs.</footer>
 
-    <script src="../assets/js/site.js" defer></script>
-    <script src="../assets/js/research.js" defer></script>
+    <script src="../assets/js/site.js?v=20261203-composed" defer></script>
+    <script src="../assets/js/research.js?v=20261203-composed" defer></script>
   </body>
 </html>

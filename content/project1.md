@@ -91,3 +91,8 @@ AGN proximity zones provide a direct probe of both the ionization state of the I
 We're using the LUMINA simulation to study AGN proximity zones of hydrogen at z ~ 6-7 and helium at z ~ 3-4. We will measure HI and HeIII proximity-zone sizes around simulated AGN and connect them to the instantaneous luminosity, accretion history, and lifetime of the central SMBH. In particular, we will follow the time-dependent evolution of ionization fronts to test how long proximity zones retain memory of previous AGN activity and whether bursty and continuous accretion histories leave distinguishable signatures. We will also quantify how neighboring galaxies, AGN, large-scale environment, and line-of-sight density fluctuations affect the measured proximity-zone size, thereby assessing how reliably observed proximity zones can be interpreted as tracers of SMBH growth.
 
 By connecting proximity-zone measurements to realistic SMBH growth histories and environments, this project will provide a physically motivated framework for interpreting current and future observations, and help establish AGN proximity zones as a powerful probe of both black-hole evolution and the topology of cosmic reionization.
+
+
+## LUMINA media
+
+The project uses the complete supplied `LUMINA_AGN_3D_4K60.mp4` film, published as `assets/videos/lumina-agn-3d-web.mp4` with a matching poster. It replaces the in-page proximity-zone artwork. The original scientific figures remain preserved.

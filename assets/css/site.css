@@ -1,7 +1,7 @@
 /* Shared accessibility and motion controls. Page art direction lives alongside this file. */
 :root {
   color-scheme: dark;
-  --focus: #a6c7ce;
+  --focus: #a9c5ff;
 }
 *,
 *::before,
@@ -64,19 +64,19 @@ a {
     "SFMono-Regular",
     Consolas,
     monospace;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  text-transform: none;
 }
 .motion-control::before {
   content: "Ⅱ";
-  color: #bd342c;
+  color: #002fa7;
   font-size: 14px;
 }
 .motion-control[data-paused="true"]::before {
   content: "▷";
 }
 .motion-control:hover {
-  border-color: #a6c7ce;
+  border-color: #a9c5ff;
 }
 @media (max-width: 600px) {
   .motion-control {
