@@ -79,3 +79,4 @@ body:is(.home-page, .journal-page, .publications-page, .research-page) {
   .journal-page :is(.lead, .room-note, .piece p) { font-size: 18px; }
   .research-page :is(.section-head h2, .project-title h2) { font-size: 34px; }
 }
+.research-ai h1 { max-width: 14ch; text-wrap: wrap; }
