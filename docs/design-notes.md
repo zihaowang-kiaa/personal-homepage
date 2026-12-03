@@ -13,7 +13,7 @@ Keep visible titles and subtitles short, direct, and informative: “Research”
 ## Visual direction
 
 - Near-black `#08090a`, off-white text (`#e8e8e2` on the homepage), Klein blue `#002fa7`, and restrained pale-blue highlights form the palette.
-- Use Helvetica Neue, Helvetica, and Arial at regular weight. The homepage name has compact spacing; subpage titles use normal tracking, with desktop sizes around 72–90 px and mobile sizes around 44–54 px. Body text is generally 16 px, with readable 14 px labels. Avoid widely tracked capitals, decorative italic styling, and tiny monospaced labels.
+- Use Times New Roman / Times for a newspaper and journal character: upright bold headings, regular serif body text at 18–19 px, and restrained Arial utility text. The homepage name is 82–112 px on desktop and 64–82 px on mobile, with only slight negative spacing. Subpage headings are 64–80 px on desktop and 44–54 px on mobile. Keep normal tracking elsewhere; avoid decorative title italics, widely spaced capitals, and tiny monospaced labels.
 - Reweight the original architectural collage through scale, contrast, and placement. The house, ruin, door, ground, and magazine cutouts remain, with one blue door and a small white figure carrying the brightest tones. Keep these elements clear of body text and scientific figures. Preserve imperfect material edges and generous dark space instead of adding ornamental interface chrome.
 - Preserve the portrait's original colors. Do not apply grayscale, desaturation, or a color-changing overlay to the portrait.
 - Only ordinary image previews may be cropped. Quantitative figures retain their full frame, colormaps, labels, scale bars, and numerical content, with contain-style fitting where needed. Decorative effects must not recolour scientific originals.
@@ -23,7 +23,7 @@ Keep visible titles and subtitles short, direct, and informative: “Research”
 
 `index.html` and the five documents in `pages/` contain the published semantic structure and editorial content. `content/*.md` retains the source material and research notes; there is no automatic Markdown-to-HTML conversion.
 
-`assets/css/site.css` provides shared focus and accessibility rules. `home.css`, `research.css`, `posts.css`, and `publications.css` own their page typography and layouts. `atmosphere.css` contains small shared display rules, including the screen-reader-only stage status. Load the baseline before the page stylesheet.
+`assets/css/site.css` provides shared focus and accessibility rules. `home.css`, `research.css`, `posts.css`, and `publications.css` own their page layouts. `editorial.css`, loaded last, defines the shared Times typography and responsive type scale. `atmosphere.css` contains small shared display rules, including the screen-reader-only stage status. Load the baseline before the page stylesheet.
 
 `assets/js/site.js` manages ambient-video motion preferences, visibility-based pausing, and native playback controls; it does not create a floating motion status control. `home.js` owns the interactive room stage, navigation, and old publication bookmarks; `research.js` owns project navigation and external-link behavior; `posts.js` owns section navigation and the photograph viewer. Load shared behavior before page-specific behavior, using deferred scripts.
 
@@ -39,7 +39,7 @@ The Cosmic dawn section and its passage have been removed entirely. Pages use or
 
 ### Publications and LUMINA
 
-`pages/publications.html` contains all eight original publication entries, using the shared dark palette and Helvetica typography. `index.html#publications` redirects to it. SciXplorer links retain the original library and bibliographic identifiers.
+`pages/publications.html` contains all eight original publication entries, using the shared dark palette and Times editorial typography. `index.html#publications` redirects to it. SciXplorer links retain the original library and bibliographic identifiers.
 
 The homepage contains no video. The LUMINA research section uses `assets/videos/lumina-agn-3d-web.mp4`: the complete 90-second, 1920 × 1080, 30 fps web rendition of `/Users/manky/Documents/LUMINA_AGN_3D_4K60.mp4`. The 4K60 original remains unchanged. Keep the complete scientific frame and legend; do not crop or colour-grade it. Video pause/play uses native controls, respects reduced motion, and pauses offscreen.
 
@@ -76,3 +76,5 @@ The standalone cosmic-star-formation / IMF discussion was removed at the author�
 The homepage THESAN thumbnail is an ungraded frame at 24 seconds from the existing `thesan-zoom-80s.mp4`, resized to 960 × 540 as `thesan-zoom-still.webp`. It preserves the source labels and scale bar.
 
 Visual references: [OMORO Flash Light](https://www.omoro.io/styles/flash-light), [OMORO Pink Phosphor](https://www.omoro.io/styles/pink-phosphor), [Axel Vervoordt — Wabi Inspirations](https://www.axel-vervoordt.com/books/wabi-inspirations), and [Vogelsberger Lab](https://www.vog-lab.com/). These informed selective exposure, photographic luminance, worn materials, and restrained presentation; they are not claims of a single historical movement.
+
+Typography references: [Monotype — Times Modern and modern times](https://enterprise.monotype.com/resources/case-studies/times-modern-and-modern-times) and [Klim — Financier design information](https://klim.co.nz/blog/financier-design-information/). The site uses system Times fonts, not those proprietary commissioned typefaces.

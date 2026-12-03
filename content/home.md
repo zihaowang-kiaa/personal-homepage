@@ -6,7 +6,7 @@ title: Zihao Wang homepage
 
 The homepage is the front room of a small house, with direct academic navigation and an architectural collage.
 
-The current composition uses a near-black background and restrained Helvetica typography. Original house, ruin, door, ground, and magazine cutouts have revised scale and contrast. A blue phosphor tone map on the door and a small generated white figure concentrate the light. The background-line script is confined to the homepage stage and uses 65 points, cool blue-grey `143,163,205`, and opacity `0.13`. Content follows ordinary document flow. Cosmic dawn, pointer lighting, scrolling parallax, and homepage video are absent. Publications have a separate page at `pages/publications.html`.
+The current composition uses a near-black background and Times-style editorial typography. Original house, ruin, door, ground, and magazine cutouts have revised scale and contrast. A blue phosphor tone map on the door and a small generated white figure concentrate the light. The background-line script is confined to the homepage stage and uses 65 points, cool blue-grey `143,163,205`, and opacity `0.13`. Content follows ordinary document flow. Cosmic dawn, pointer lighting, scrolling parallax, and homepage video are absent. Publications have a separate page at `pages/publications.html`.
 
 Ordinary image previews may be cropped; quantitative figures and scientific movies keep their complete frame and original labels. Source photographs, figures, movies, and earlier collage assets remain preserved. See [design notes](../docs/design-notes.md) and [the flash-figure provenance record](../docs/media/flash-figure.md).
 

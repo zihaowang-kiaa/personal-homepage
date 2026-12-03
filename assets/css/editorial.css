@@ -1,0 +1,81 @@
+:root {
+  --editorial: "Times New Roman", Times, "Songti SC", serif;
+  --utility: Arial, Helvetica, sans-serif;
+  --serif: var(--editorial);
+}
+body:is(.home-page, .journal-page, .publications-page, .research-page) {
+  font-family: var(--editorial);
+  font-size: 18px;
+  line-height: 1.6;
+  font-kerning: normal;
+}
+:is(.home-page, .journal-page, .publications-page, .research-page) :is(h1, h2, h3) {
+  font-family: var(--editorial);
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: normal;
+  text-transform: none;
+}
+.home-page h1 {
+  font-size: clamp(82px, 7.5vw, 112px);
+  line-height: .98;
+  letter-spacing: -.025em;
+  margin-bottom: 30px;
+}
+.home-page h1 > span { padding-left: .23em; }
+.home-page .name-period { display: none; }
+.mark { font: 700 26px/1.1 var(--editorial); letter-spacing: -.025em; }
+.home-page .eyebrow { font: 15px/1.5 var(--editorial); margin-bottom: 30px; }
+:is(.home-page, .publications-page) .nav-links { font: 400 16px/1.5 var(--editorial); letter-spacing: normal; }
+.home-page .lead { font: 400 19px/1.55 var(--editorial); max-width: 350px; }
+.home-page .bio-copy p { font: 400 19px/1.65 var(--editorial); }
+.home-page .bio-copy { max-width: 64ch; }
+.home-page .section-title { font: 700 clamp(36px, 3.3vw, 46px)/1.1 var(--editorial); }
+.home-page .project-card h3 { font: 700 clamp(28px, 2.5vw, 36px)/1.15 var(--editorial); }
+.home-page .project-card p { font: 400 18px/1.6 var(--editorial); }
+.home-page .post-item h3 { font: 700 28px/1.15 var(--editorial); }
+.home-page .post-item p { font: 400 18px/1.5 var(--editorial); }
+.home-page .post-item a { font: 400 14px/1.5 var(--utility); }
+.home-page .contact-links a:first-child { font-family: var(--editorial); font-size: clamp(22px, 2.6vw, 38px); }
+.journal-page h1,
+.research-page h1,
+.publications-page .publication-heading h1 {
+  font: 700 clamp(64px, 5.5vw, 80px)/1.04 var(--editorial);
+  letter-spacing: -.015em;
+}
+.journal-page h1 em,
+.journal-page .room-title em { font-style: normal; font-weight: inherit; color: inherit; }
+.journal-page .room-title { font: 700 clamp(36px, 3.5vw, 48px)/1.12 var(--editorial); }
+.journal-page .piece h3 { font: 700 clamp(26px, 2.3vw, 32px)/1.15 var(--editorial); }
+.journal-page .album-title h3 { font: 700 clamp(30px, 3vw, 42px)/1.15 var(--editorial); }
+.journal-page :is(.lead, .room-note, .piece p, .album-title p) { font: 400 19px/1.6 var(--editorial); }
+.journal-page .room-note { max-width: 65ch; }
+.research-page :is(.subtitle, .advisor-line, .work-body ul, .sim-card ul) { font-size: 18px; line-height: 1.65; }
+.research-page :is(.section-head h2, .project-title h2) { font-size: clamp(34px, 3.3vw, 46px); line-height: 1.12; }
+.research-page :is(.major-card h3, .route-card h3, .sim-card h3, .work-body h3) { font-size: clamp(28px, 2.5vw, 36px); line-height: 1.15; }
+.publications-page .publication h3 { font: 700 clamp(24px, 2vw, 29px)/1.2 var(--editorial); }
+.publications-page .publication p { font: 400 18px/1.6 var(--editorial); }
+.publications-page .publication .authors { font: 400 14px/1.7 var(--utility); }
+:is(.home-page, .journal-page, .publications-page, .research-page) :is(.hero-actions, .text-link, .source-link, .quiet-link, .section-more, .stage-label, .portrait-caption, .contact-links, .kicker, .room-label, .work-type, .authors, .venue, footer) {
+  font-family: var(--utility);
+  letter-spacing: normal;
+}
+.journal-page .piece a, .journal-page .album-title::before { font-family: var(--utility); }
+@media (max-width: 1000px) and (min-width: 761px) {
+  :is(.home-page, .publications-page) .nav-links { font-size: 15px; gap: 17px; }
+}
+@media (max-width: 760px) {
+  .home-page h1 { font-size: clamp(64px, 18.5vw, 82px); line-height: .96; }
+  .home-page .eyebrow { font-size: 14px; margin-bottom: 24px; }
+  .home-page .lead, .home-page .bio-copy p { font-size: 18px; line-height: 1.55; }
+  .home-page .section-title { font-size: 34px; }
+  .home-page .project-card h3 { font-size: 29px; }
+  .home-page .project-card p { font-size: 18px; }
+  .home-page .post-item h3 { font-size: 27px; }
+  .home-page .contact-links a:first-child { font-size: 20px; }
+  :is(.home-page, .publications-page) .nav-links { font-size: 18px; }
+  .journal-page h1, .research-page h1, .publications-page .publication-heading h1 { font-size: clamp(44px, 10.5vw, 54px); line-height: 1.04; }
+  .journal-page .room-title { font-size: 36px; }
+  .journal-page :is(.lead, .room-note, .piece p) { font-size: 18px; }
+  .research-page :is(.section-head h2, .project-title h2) { font-size: 34px; }
+}
