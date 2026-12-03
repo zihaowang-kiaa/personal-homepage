@@ -1,0 +1,79 @@
+:root {
+  --accent-bright: #456fe2;
+  --accent-line: #365fc9;
+  --afterglow: #2f5fde;
+  --figure-halo: #d9e3ff70;
+  --figure-halo-strong: #d9e3ff90;
+  --project-hover: #a9bce9;
+  --door-filter: url('#blue-phosphor');
+}
+html[data-theme="red"],
+html[data-theme="red"] body {
+  --accent: #bd342c;
+  --accent-bright: #d65b4e;
+  --accent-line: #bd342c;
+  --cyan: #a6c7ce;
+  --focus: #a6c7ce;
+  --phosphor: #a6c7ce;
+  --ink: #efeae2;
+  --muted: #b3afa8;
+  --dim: #8e8d87;
+  --line: rgba(239, 234, 226, .18);
+  --afterglow: #bd342c;
+  --figure-halo: #ffe0d770;
+  --figure-halo-strong: #ffe0d790;
+  --project-hover: #d3b4ab;
+  --door-filter: url('#red-phosphor');
+}
+html[data-theme="red"] .journal-page .hero::before {
+  background: radial-gradient(ellipse at 65% 55%, #bd342c18, transparent 65%);
+}
+html[data-theme="red"] .home-stage canvas { filter: grayscale(1); }
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 8px 0;
+  border: 0;
+  background: none;
+  color: var(--dim, #969894);
+  font: 400 14px/1.2 Arial, Helvetica, sans-serif;
+  letter-spacing: normal;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.theme-toggle > span:not([data-palette]) { opacity: .5; }
+.theme-toggle [data-palette] {
+  padding: 4px 0;
+  border-bottom: 1px solid transparent;
+}
+html:not([data-theme="red"]) .theme-toggle [data-palette="blue"],
+html[data-theme="red"] .theme-toggle [data-palette="red"] {
+  color: var(--ink);
+  border-bottom-color: var(--accent-line);
+}
+.theme-toggle:hover [data-palette] { color: var(--ink); }
+.site-nav .nav-links { margin-left: auto; }
+.site-nav > .theme-toggle { order: 3; flex: 0 0 auto; }
+.project-options > .theme-toggle,
+.collection-options > .theme-toggle {
+  width: 100%;
+  justify-content: flex-start;
+  border-top: 1px solid var(--line);
+  padding: 12px 0;
+}
+.collection-options > .theme-toggle { padding-right: 16px; padding-left: 16px; }
+@media (min-width: 761px) and (max-width: 1100px) {
+  .site-nav { gap: 16px; }
+  .site-nav .nav-links { font-size: 14px; gap: 12px; }
+  .site-nav > .theme-toggle { font-size: 12px; }
+}
+@media (max-width: 760px) {
+  .site-nav .mark { margin-right: auto; }
+  .site-nav > .theme-toggle { order: 1; font-size: 12px; }
+  .site-nav .menu-toggle { order: 2; }
+  .site-nav .nav-links { order: 3; margin-left: 0; }
+}
+@media print { .theme-toggle { display: none; } }

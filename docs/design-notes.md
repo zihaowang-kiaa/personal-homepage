@@ -23,7 +23,7 @@ Keep visible titles and subtitles short, direct, and informative: “Research”
 
 `index.html` and the five documents in `pages/` contain the published semantic structure and editorial content. `content/*.md` retains the source material and research notes; there is no automatic Markdown-to-HTML conversion.
 
-`assets/css/site.css` provides shared focus and accessibility rules. `home.css`, `research.css`, `posts.css`, and `publications.css` own their page layouts. `editorial.css`, loaded last, defines the shared Times typography and responsive type scale. `atmosphere.css` contains small shared display rules, including the screen-reader-only stage status. Load the baseline before the page stylesheet.
+`assets/css/site.css` provides shared focus and accessibility rules. `home.css`, `research.css`, `posts.css`, and `publications.css` own their page layouts. `editorial.css` defines the shared Times typography and responsive type scale. `atmosphere.css` contains small shared display rules, including the screen-reader-only stage status. Load the baseline before the page stylesheet.
 
 `assets/js/site.js` manages ambient-video motion preferences, visibility-based pausing, and native playback controls; it does not create a floating motion status control. `home.js` owns the interactive room stage, navigation, and old publication bookmarks; `research.js` owns project navigation and external-link behavior; `posts.js` owns section navigation and the photograph viewer. Load shared behavior before page-specific behavior, using deferred scripts.
 
@@ -78,3 +78,7 @@ The homepage THESAN thumbnail is an ungraded frame at 24 seconds from the existi
 Visual references: [OMORO Flash Light](https://www.omoro.io/styles/flash-light), [OMORO Pink Phosphor](https://www.omoro.io/styles/pink-phosphor), [Axel Vervoordt — Wabi Inspirations](https://www.axel-vervoordt.com/books/wabi-inspirations), and [Vogelsberger Lab](https://www.vog-lab.com/). These informed selective exposure, photographic luminance, worn materials, and restrained presentation; they are not claims of a single historical movement.
 
 Typography references: [Monotype — Times Modern and modern times](https://enterprise.monotype.com/resources/case-studies/times-modern-and-modern-times) and [Klim — Financier design information](https://klim.co.nz/blog/financier-design-information/). The site uses system Times fonts, not those proprietary commissioned typefaces.
+
+### Palette switch
+
+`palette.css` is loaded after the typography layer. `theme.js` restores `zihao-homepage-palette` from localStorage before page styling, then adds a keyboard-accessible Blue / Red toggle. The homepage and publications navigation display it directly; research and journal pages include it in their section menus. Red uses the original `#bd342c`, warm ivory, and cool pale accent, with a matching red phosphor filter for the doorway. Current Times typography and content remain the same in both modes. Storage failures fall back to a functional in-page switch. Portraits, album photographs, scientific figures, and videos are not recoloured.

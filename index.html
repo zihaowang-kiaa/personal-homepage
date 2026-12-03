@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <script src="assets/js/theme.js?v=20261203-palettes"></script>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Zihao Wang | Homepage</title>
@@ -70,9 +71,10 @@
       }
     </script>
     <link rel="stylesheet" href="assets/css/site.css?v=20261203-composed" />
-    <link rel="stylesheet" href="assets/css/home.css?v=20261203-composed" />
+    <link rel="stylesheet" href="assets/css/home.css?v=20261203-palettes" />
     <link rel="stylesheet" href="assets/css/atmosphere.css?v=20261203-composed" />
-    <link rel="stylesheet" href="assets/css/editorial.css?v=20261203-times" />
+    <link rel="stylesheet" href="assets/css/editorial.css?v=20261203-palettes" />
+    <link rel="stylesheet" href="assets/css/palette.css?v=20261203-palettes" />
   </head>
   <body class="home-page">
     <a class="skip-link" href="#about-me">Skip to content</a>
@@ -126,6 +128,14 @@
                 <feFuncR type="table" tableValues="0 0 .015 .16 .84" />
                 <feFuncG type="table" tableValues="0 .035 .18 .42 .9" />
                 <feFuncB type="table" tableValues=".015 .3 .66 .95 1" />
+              </feComponentTransfer>
+            </filter>
+            <filter id="red-phosphor" color-interpolation-filters="sRGB">
+              <feColorMatrix type="saturate" values="0" />
+              <feComponentTransfer>
+                <feFuncR type="table" tableValues=".015 .3 .74 .95 1" />
+                <feFuncG type="table" tableValues="0 .025 .12 .38 .92" />
+                <feFuncB type="table" tableValues="0 .02 .1 .25 .87" />
               </feComponentTransfer>
             </filter>
           </defs>
