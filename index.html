@@ -71,7 +71,7 @@
       }
     </script>
     <link rel="stylesheet" href="assets/css/site.css?v=20261203-composed" />
-    <link rel="stylesheet" href="assets/css/home.css?v=20261203-palettes" />
+    <link rel="stylesheet" href="assets/css/home.css?v=20261204-media" />
     <link rel="stylesheet" href="assets/css/atmosphere.css?v=20261203-composed" />
     <link rel="stylesheet" href="assets/css/editorial.css?v=20261203-palettes" />
     <link rel="stylesheet" href="assets/css/palette.css?v=20261203-palettes" />
@@ -349,54 +349,81 @@
           </div>
 
           <div class="research-grid">
-            <a
-              class="tile project-card"
-              href="pages/high-redshift-black-holes-agns.html"
-              aria-label="Open project: High-redshift black holes and AGNs"
-            >
-              <div
+            <article class="tile project-card">
+              <video
                 class="tile-visual"
-                aria-hidden="true"
-              ></div>
-              <div class="tile-body">
+                data-ambient
+                controls
+                loop
+                muted
+                playsinline
+                preload="metadata"
+                poster="assets/images/research/lumina-agn-poster.webp"
+                aria-label="LUMINA simulation preview"
+              >
+                <source src="assets/videos/research-lumina-preview.mp4" type="video/mp4" />
+              </video>
+              <a
+                class="tile-body"
+                href="pages/high-redshift-black-holes-agns.html"
+                aria-label="Open project: High-redshift black holes and AGNs"
+              >
                 <h3>Black holes &amp; AGNs</h3>
                 <p>
                   From black hole seeds and Little Red Dots to AGN proximity
                   zones in LUMINA.
                 </p>
-              </div>
-            </a>
-            <a
-              class="tile project-card"
-              href="pages/high-redshift-galaxies-star-formation.html"
-              aria-label="Open project: High-redshift galaxies and star formation"
-            >
-              <div
+              </a>
+            </article>
+            <article class="tile project-card">
+              <video
                 class="tile-visual"
-                aria-hidden="true"
-              ></div>
-              <div class="tile-body">
+                data-ambient
+                controls
+                loop
+                muted
+                playsinline
+                preload="metadata"
+                poster="assets/images/research/thesan-zoom-still.webp"
+                aria-label="THESAN-ZOOM simulation preview"
+              >
+                <source src="assets/videos/research-thesan-preview.mp4" type="video/mp4" />
+              </video>
+              <a
+                class="tile-body"
+                href="pages/high-redshift-galaxies-star-formation.html"
+                aria-label="Open project: High-redshift galaxies and star formation"
+              >
                 <h3>The first galaxies</h3>
                 <p>
                   Exploring how galaxies form during reionization with
                   THESAN-ZOOM.
                 </p>
-              </div>
-            </a>
-            <a
-              class="tile project-card"
-              href="pages/artificial-intelligence-astronomy.html"
-              aria-label="Open project: Artificial Intelligence for astronomy"
-            >
-              <div
+              </a>
+            </article>
+            <article class="tile project-card">
+              <video
                 class="tile-visual"
-                aria-hidden="true"
-              ></div>
-              <div class="tile-body">
+                data-ambient
+                controls
+                loop
+                muted
+                playsinline
+                preload="metadata"
+                poster="assets/images/research/research-survey-poster.webp"
+                aria-label="Animated JWST survey image"
+              >
+                <source src="assets/videos/research-survey-preview.mp4" type="video/mp4" />
+              </video>
+              <a
+                class="tile-body"
+                href="pages/artificial-intelligence-astronomy.html"
+                aria-label="Open project: Artificial Intelligence for astronomy"
+              >
                 <h3>Machine learning</h3>
                 <p>Developing methods to interpret astronomical surveys.</p>
-              </div>
-            </a>
+              </a>
+            </article>
           </div>
         </div>
       </section>

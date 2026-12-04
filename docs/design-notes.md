@@ -41,7 +41,7 @@ The Cosmic dawn section and its passage have been removed entirely. Pages use or
 
 `pages/publications.html` contains all eight original publication entries, using the shared dark palette and Times editorial typography. `index.html#publications` redirects to it. SciXplorer links retain the original library and bibliographic identifiers.
 
-The homepage contains no video. The LUMINA research section uses `assets/videos/lumina-agn-3d-web.mp4`: the complete 90-second, 1920 × 1080, 30 fps web rendition of `/Users/manky/Documents/LUMINA_AGN_3D_4K60.mp4`. The 4K60 original remains unchanged. Keep the complete scientific frame and legend; do not crop or colour-grade it. Video pause/play uses native controls, respects reduced motion, and pauses offscreen.
+The homepage hero contains no video. Its Research section has three equally sized 16:9 video previews with native controls, muted playback when visible, offscreen pausing, and reduced-motion support. The LUMINA research section uses `assets/videos/lumina-agn-3d-web.mp4`: the complete 90-second, 1920 × 1080, 30 fps web rendition of `/Users/manky/Documents/LUMINA_AGN_3D_4K60.mp4`. The 4K60 original remains unchanged. Keep the complete scientific frame and legend; do not crop or colour-grade it. Video pause/play uses native controls, respects reduced motion, and pauses offscreen.
 
 ## Assets and preservation
 
