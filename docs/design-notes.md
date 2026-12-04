@@ -57,7 +57,7 @@ The previous cover, now replaced in-page by the LUMINA film, is a separately nam
 
 The `album_previews` mapping pairs each original in `albums/` with its optimized WebP preview in `assets/images/albums/`. Keep the originals and the mapping: previews are for efficient browsing, while original links preserve access to the full photograph. Keep album and photograph order intact. Album order is Sri Lanka, USA, Malaysia & Singapore, Tibet, Qinhuangdao, Haikou, and Experimental.
 
-The current CV is `docs/cv/Zihao_2026.pdf`. Sources and supporting files live under `docs/cv/source/`. The root `Zihao_2026.pdf` is a compatibility copy for existing bookmarks and must remain synchronized when the CV changes.
+The CV has two editions: `docs/cv/Zihao_2026_blue.pdf` uses Klein blue (`#002fa7`), and `docs/cv/Zihao_2026_red.pdf` uses the original CV red (`#c41230`). They share content, fonts, and layout. Main CV links follow the selected site palette; Contact offers both editions directly. Sources and supporting files live under `docs/cv/source/`. The original red `docs/cv/Zihao_2026.pdf` and root `Zihao_2026.pdf` are matching compatibility copies for existing bookmarks.
 
 `archive/` preserves local historical pages, experiments, and source assets. `output/` is for local generated previews and verification artifacts. Preserve these directories locally; do not commit them. Published HTML, CSS, and JavaScript must not depend on either directory.
 

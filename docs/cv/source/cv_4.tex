@@ -6,14 +6,14 @@
 \usepackage[left=0.75in,top=0.6in,right=0.75in,bottom=0.1in]{geometry} % Document margins
 \newcommand{\tab}[1]{\hspace{.2667\textwidth}\rlap{#1}}
 \newcommand{\itab}[1]{\hspace{0em}\rlap{#1}}
-\newcommand{\myname}{\textcolor{CarnegieMellonRed}{\textbf{Z. Wang}}}
+\newcommand{\myname}{\textcolor{CVAccent}{\textbf{Z. Wang}}}
 \newcommand{\pubentry}[6]{\noindent[#1] #2, #3, \textit{#4}, #5 \href{https://arxiv.org/abs/#6}{[#6]}\par}
 \name{Zihao(Matthew) Wang} % Your name
 \address{Homepage: \href{https://zihaowang-kiaa.github.io/personal-homepage/}{\texttt{website}}}
 \address{
 \href{https://github.com/zihaowang-kiaa}{Github} \\
 \href{https://orcid.org/my-orcid?orcid=0009-0007-4590-6550}{Orcid} \\
-\href{ https://ui.adsabs.harvard.edu/public-libraries/KrWPK55_RIi-0et1K3-kDQ}{NASA ADS}
+\href{https://scixplorer.org/public-libraries/KrWPK55_RIi-0et1K3-kDQ}{SciXplorer}
 }
 
 \address{
@@ -22,11 +22,13 @@ Contact: (+86) 13309023239
 }
 % Your phone number and email
 
-\definecolor{CarnegieMellonRed}{RGB}{196,18,48}
+\providecommand{\CVAccentModel}{RGB}
+\providecommand{\CVAccentValue}{196,18,48}
+\definecolor{CVAccent}{\CVAccentModel}{\CVAccentValue}
 
 \renewenvironment{rSection}[1]{
 \sectionskip
-\textcolor{CarnegieMellonRed}{\MakeUppercase{#1}}
+\textcolor{CVAccent}{\MakeUppercase{#1}}
 \sectionlineskip
 \hrule
 \begin{list}{}{
