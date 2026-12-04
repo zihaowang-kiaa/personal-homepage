@@ -32,13 +32,15 @@ My photographs are partly shaped by Theo Angelopoulos and Andrei Tarkovsky: low 
 
 Album order:
 
-1. Sri Lanka
-2. USA
-3. Malaysia & Singapore
-4. Tibet
-5. Qinhuangdao
-6. Haikou
-7. Experimental
+1. Altay
+2. Canada
+3. Sri Lanka
+4. USA
+5. Malaysia & Singapore
+6. Tibet
+7. Qinhuangdao
+8. Haikou
+9. Experimental
 
 ## Lecture Notes
 

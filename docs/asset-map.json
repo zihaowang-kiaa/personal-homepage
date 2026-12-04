@@ -110,6 +110,33 @@
     "albums/Experimental/DSC00271.jpg": "assets/images/albums/Experimental/dsc00271.webp",
     "albums/Experimental/DSC00272.jpg": "assets/images/albums/Experimental/dsc00272.webp",
     "albums/Experimental/DSC00274.jpg": "assets/images/albums/Experimental/dsc00274.webp",
-    "albums/Experimental/DSC00285.jpg": "assets/images/albums/Experimental/dsc00285.webp"
+    "albums/Experimental/DSC00285.jpg": "assets/images/albums/Experimental/dsc00285.webp",
+    "albums/Altay/cover.JPG": "assets/images/albums/Altay/cover.webp",
+    "albums/Altay/IMG_20261202200514632.JPG": "assets/images/albums/Altay/img-20261202200514632.webp",
+    "albums/Altay/IMG_20261202200708516.JPG": "assets/images/albums/Altay/img-20261202200708516.webp",
+    "albums/Altay/IMG_20261202201213803.JPG": "assets/images/albums/Altay/img-20261202201213803.webp",
+    "albums/Altay/IMG_20261202202039422.JPG": "assets/images/albums/Altay/img-20261202202039422.webp",
+    "albums/Altay/IMG_20261202224443200.JPG": "assets/images/albums/Altay/img-20261202224443200.webp",
+    "albums/Altay/IMG_20261202230656968.JPG": "assets/images/albums/Altay/img-20261202230656968.webp",
+    "albums/Altay/IMG_20261202231058691.JPG": "assets/images/albums/Altay/img-20261202231058691.webp",
+    "albums/Canada/cover.jpg": "assets/images/albums/Canada/cover.webp",
+    "albums/Canada/fxn 2026-08-10 182517F7EEDE10FE13.JPG": "assets/images/albums/Canada/fxn-2026-08-10-182517f7eede10fe13.webp",
+    "albums/Canada/fxn 2026-08-10 182729F9FB3A44144E.JPG": "assets/images/albums/Canada/fxn-2026-08-10-182729f9fb3a44144e.webp",
+    "albums/Canada/fxn 2026-08-10 18295543953D6701F3.JPG": "assets/images/albums/Canada/fxn-2026-08-10-18295543953d6701f3.webp",
+    "albums/Canada/fxn 2026-08-11 1041070CBB04E35FCD.JPG": "assets/images/albums/Canada/fxn-2026-08-11-1041070cbb04e35fcd.webp",
+    "albums/Canada/fxn 2026-08-11 1055310F44FDE863B7.JPG": "assets/images/albums/Canada/fxn-2026-08-11-1055310f44fde863b7.webp",
+    "albums/Canada/fxn 2026-08-12 1350597C951699C36C.JPG": "assets/images/albums/Canada/fxn-2026-08-12-1350597c951699c36c.webp",
+    "albums/Canada/fxn 2026-08-12 135206CEE412ED7F74.jpg": "assets/images/albums/Canada/fxn-2026-08-12-135206cee412ed7f74.webp",
+    "albums/Canada/fxn 2026-08-12 14034750F7F51171FE.jpg": "assets/images/albums/Canada/fxn-2026-08-12-14034750f7f51171fe.webp",
+    "albums/Canada/fxn 2026-08-12 144641BF9EBC7A8CBC.jpg": "assets/images/albums/Canada/fxn-2026-08-12-144641bf9ebc7a8cbc.webp",
+    "albums/Canada/fxn 2026-08-13 21023966B5363C26E5.JPG": "assets/images/albums/Canada/fxn-2026-08-13-21023966b5363c26e5.webp",
+    "albums/Canada/fxn 2026-08-15 181044EF04DE65D49C.JPG": "assets/images/albums/Canada/fxn-2026-08-15-181044ef04de65d49c.webp",
+    "albums/Canada/fxn 2026-08-15 20345415135F72F125.JPG": "assets/images/albums/Canada/fxn-2026-08-15-20345415135f72f125.webp",
+    "albums/Canada/fxn 2026-08-24 121042E6B14A5E5375.JPG": "assets/images/albums/Canada/fxn-2026-08-24-121042e6b14a5e5375.webp",
+    "albums/Canada/IMG_3228.JPG": "assets/images/albums/Canada/img-3228.webp",
+    "albums/Canada/IMG_3461.HEIC": "assets/images/albums/Canada/img-3461.webp"
+  },
+  "album_viewer_fallbacks": {
+    "albums/Canada/IMG_3461.HEIC": "assets/images/albums/Canada/img-3461.jpg"
   }
 }

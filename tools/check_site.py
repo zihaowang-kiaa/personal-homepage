@@ -20,7 +20,7 @@ class Page(HTMLParser):
             if identifier in self.ids: self.duplicates.append(identifier)
             self.ids.add(identifier)
         if tag == 'h1': self.h1 += 1
-        for key in ('src', 'href', 'poster', 'data-alt-src'):
+        for key in ('src', 'href', 'poster', 'data-alt-src', 'data-original'):
             if attrs.get(key): self.refs.append(attrs[key])
         if attrs.get('style'):
             self.refs.extend(re.findall(r'url\([\'\"]?([^\)\'\"]+)', attrs['style']))

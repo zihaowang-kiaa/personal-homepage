@@ -28,7 +28,7 @@
     const current = photos[index];
     image.src = current.href;
     image.alt = current.querySelector("img").alt;
-    original.href = current.href;
+    original.href = current.dataset.original || current.href;
     caption.textContent = `${albumName} / ${index + 1} of ${photos.length}`;
   }
   function step(direction) {
