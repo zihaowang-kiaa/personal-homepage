@@ -54,4 +54,4 @@ Cinema, music, essays, astronomy notes, and photography live on the posts page. 
 - ORCID: https://orcid.org/0009-0007-4590-6550
 - SciXplorer: https://scixplorer.org/public-libraries/KrWPK55_RIi-0et1K3-kDQ
 - Email: zihaowang25@stu.pku.edu.cn
-- CV: docs/cv/Zihao_2026_blue.pdf or docs/cv/Zihao_2026_red.pdf, matching the selected palette; both are also linked in Contact.
+- CV: docs/cv/Zihao_2026_blue.pdf or docs/cv/Zihao_2026_red.pdf, matching the selected palette at every CV link, including Contact.
