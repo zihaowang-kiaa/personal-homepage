@@ -14,6 +14,15 @@
     }
   });
 
+  function openLinkedAlbum() {
+    const album = document.getElementById(location.hash.slice(1));
+    if (!album?.matches("details.album")) return;
+    album.open = true;
+    album.querySelector("summary").scrollIntoView({ block: "start" });
+  }
+  window.addEventListener("hashchange", openLinkedAlbum);
+  openLinkedAlbum();
+
   const viewer = document.querySelector(".photo-viewer");
   if (!viewer || typeof viewer.showModal !== "function") return;
   const image = viewer.querySelector(".viewer-image");

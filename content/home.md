@@ -49,7 +49,7 @@ Machine Learning, big data, JWST, CSST
 
 ## Posts & photos
 
-Cinema, music, essays, astronomy notes, and photography live on the posts page. The homepage keeps a compact preview with Jean-Luc Godard, Ingmar Bergman, and NJU Astro Notes.
+Cinema, music, essays, astronomy notes, and photography live on the posts page. The homepage has two independently paginated rows: Posts (seven articles and NJU Astro Notes) and Photos (nine albums). Album covers link directly to their expanded galleries.
 
 ## Links
 

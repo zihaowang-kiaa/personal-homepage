@@ -71,7 +71,7 @@
       }
     </script>
     <link rel="stylesheet" href="assets/css/site.css?v=20261203-composed" />
-    <link rel="stylesheet" href="assets/css/home.css?v=20261204-media" />
+    <link rel="stylesheet" href="assets/css/home.css?v=20261213-rows" />
     <link rel="stylesheet" href="assets/css/atmosphere.css?v=20261203-composed" />
     <link rel="stylesheet" href="assets/css/editorial.css?v=20261213-cover-crops" />
     <link rel="stylesheet" href="assets/css/palette.css?v=20261203-palettes" />
@@ -641,85 +641,144 @@
         </div>
       </section>
 
-      <section id="posts" aria-labelledby="posts-title">
+      <section id="posts" aria-labelledby="posts-title photos-title">
         <div class="section-inner">
-          <div class="section-head">
-
-            <h2 class="section-title" id="posts-title">
-              Posts &amp; photos
-            </h2>
+          <div class="posts-row">
+            <div class="section-head">
+              <h2 class="section-title" id="posts-title">Posts</h2>
+              <div class="posts-pager" hidden>
+                <button type="button" aria-label="Previous posts" aria-controls="posts-track" data-step="-1">←</button>
+                <span class="posts-position" role="status" aria-atomic="true"></span>
+                <button type="button" aria-label="Next posts" aria-controls="posts-track" data-step="1">→</button>
+              </div>
+            </div>
+            <div class="posts-track" id="posts-track" aria-labelledby="posts-title" role="group">
+              <article class="post-item">
+                <a href="https://mp.weixin.qq.com/s/I6Xo-brK2xpNoHSF5OMtHA" target="_blank" rel="noopener noreferrer">
+                  <img class="post-cover" src="assets/images/journal/godard.webp" alt="" loading="lazy" decoding="async" />
+                  <h3>Jean-Luc Godard</h3>
+                  <p>"Devenir immortel, et puis mourir."</p>
+                </a>
+              </article>
+              <article class="post-item">
+                <a href="https://mp.weixin.qq.com/s/m4QbQFYOqTBRORcvA1hBSA" target="_blank" rel="noopener noreferrer">
+                  <img class="post-cover" src="assets/images/journal/bergman-reviews.webp" alt="" loading="lazy" decoding="async" />
+                  <h3>Ingmar Bergman</h3>
+                  <p>Jungfrukallan and Det sjunde inseglet.</p>
+                </a>
+              </article>
+              <article class="post-item">
+                <a href="https://mp.weixin.qq.com/s/vlDTCf8pRov17GMUjiBAyg" target="_blank" rel="noopener noreferrer">
+                  <img class="post-cover" src="assets/images/journal/solaris.webp" alt="" loading="lazy" decoding="async" />
+                  <h3>Andrei Tarkovsky</h3>
+                  <p>Notes on Solaris.</p>
+                </a>
+              </article>
+              <article class="post-item">
+                <a href="https://mp.weixin.qq.com/s/31TZB1Z_6ozvH3yI-PlzRQ" target="_blank" rel="noopener noreferrer">
+                  <img class="post-cover" src="assets/images/journal/frankocean.webp" alt="" loading="lazy" decoding="async" />
+                  <h3>Frank Ocean</h3>
+                  <p>R&amp;B notes.</p>
+                </a>
+              </article>
+              <article class="post-item">
+                <a href="https://mp.weixin.qq.com/s/XeZ3EyQzIqwQacOqIBAeeg" target="_blank" rel="noopener noreferrer">
+                  <img class="post-cover" src="assets/images/journal/sza.webp" alt="" loading="lazy" decoding="async" />
+                  <h3>SZA</h3>
+                  <p>Music notes.</p>
+                </a>
+              </article>
+              <article class="post-item">
+                <a href="https://mp.weixin.qq.com/s/s3-W_PXP5dQc60TuwONjeA" target="_blank" rel="noopener noreferrer">
+                  <img class="post-cover" src="assets/images/journal/loveletter.webp" alt="" loading="lazy" decoding="async" />
+                  <h3>Untitled 02</h3>
+                  <p>A personal essay.</p>
+                </a>
+              </article>
+              <article class="post-item">
+                <a href="https://mp.weixin.qq.com/s/g4pQfA47IGtuH1JtKqNDVQ" target="_blank" rel="noopener noreferrer">
+                  <img class="post-cover" src="assets/images/journal/nanjing0.webp" alt="" loading="lazy" decoding="async" />
+                  <h3>Untitled 01</h3>
+                  <p>Notes on Nanjing.</p>
+                </a>
+              </article>
+              <article class="post-item">
+                <a href="https://box.nju.edu.cn/d/1e6a63c9716c4daaa7a5/" target="_blank" rel="noopener noreferrer">
+                  <img class="post-cover" src="assets/images/journal/button.webp" alt="" loading="lazy" decoding="async" />
+                  <h3>NJU Astro Notes</h3>
+                  <p>Astronomy study notes and resources.</p>
+                </a>
+              </article>
+            </div>
           </div>
 
-          <div class="posts-grid">
-            <article class="post-item has-cover">
-              <div
-                class="post-cover"
-                style="
-                  background-image: url(&quot;assets/images/journal/godard.webp&quot;);
-                "
-                aria-hidden="true"
-              ></div>
-              <div class="post-body">
-                <h3>Jean-Luc Godard</h3>
-                <p>"Devenir immortel, et puis mourir."</p>
-                <p>
-                  <a
-                    href="https://mp.weixin.qq.com/s/I6Xo-brK2xpNoHSF5OMtHA"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    >Read post</a
-                  >
-                </p>
+          <div class="posts-row">
+            <div class="section-head">
+              <h2 class="section-title" id="photos-title">Photos</h2>
+              <div class="posts-pager" hidden>
+                <button type="button" aria-label="Previous photos" aria-controls="photos-track" data-step="-1">←</button>
+                <span class="posts-position" role="status" aria-atomic="true"></span>
+                <button type="button" aria-label="Next photos" aria-controls="photos-track" data-step="1">→</button>
               </div>
-            </article>
-            <article class="post-item has-cover">
-              <div
-                class="post-cover"
-                style="
-                  background-image: url(&quot;assets/images/journal/bergman-reviews.webp&quot;);
-                "
-                aria-hidden="true"
-              ></div>
-              <div class="post-body">
-                <h3>Ingmar Bergman</h3>
-                <p>Jungfrukallan and Det sjunde inseglet.</p>
-                <p>
-                  <a
-                    href="https://mp.weixin.qq.com/s/m4QbQFYOqTBRORcvA1hBSA"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    >Read post</a
-                  >
-                </p>
-              </div>
-            </article>
-            <article class="post-item has-cover">
-              <div
-                class="post-cover"
-                style="
-                  background-image: url(&quot;assets/images/journal/button.webp&quot;);
-                "
-                aria-hidden="true"
-              ></div>
-              <div class="post-body">
-                <h3>Astro Notes</h3>
-                <p>Study notes and astronomy-related resources.</p>
-                <p>
-                  <a
-                    href="https://box.nju.edu.cn/d/1e6a63c9716c4daaa7a5/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    >Open resource</a
-                  >
-                </p>
-              </div>
-            </article>
+            </div>
+            <div class="posts-track" id="photos-track" aria-labelledby="photos-title" role="group">
+              <article class="post-item">
+                <a href="pages/posts.html#album-altay">
+                  <img class="post-cover" src="assets/images/albums/Altay/cover.webp" alt="" loading="lazy" decoding="async" />
+                  <h3>Altay</h3>
+                </a>
+              </article>
+              <article class="post-item">
+                <a href="pages/posts.html#album-canada">
+                  <img class="post-cover" src="assets/images/albums/Canada/cover.webp" alt="" loading="lazy" decoding="async" />
+                  <h3>Canada</h3>
+                </a>
+              </article>
+              <article class="post-item">
+                <a href="pages/posts.html#album-sri-lanka">
+                  <img class="post-cover" src="assets/images/albums/SriLanka/cover.webp" alt="" loading="lazy" decoding="async" />
+                  <h3>Sri Lanka</h3>
+                </a>
+              </article>
+              <article class="post-item">
+                <a href="pages/posts.html#album-usa">
+                  <img class="post-cover" src="assets/images/albums/USA/cover.webp" alt="" loading="lazy" decoding="async" />
+                  <h3>USA</h3>
+                </a>
+              </article>
+              <article class="post-item">
+                <a href="pages/posts.html#album-malaysia-singapore">
+                  <img class="post-cover" src="assets/images/albums/Malaysia&amp;Singapore/cover.webp" alt="" loading="lazy" decoding="async" />
+                  <h3>Malaysia &amp; Singapore</h3>
+                </a>
+              </article>
+              <article class="post-item">
+                <a href="pages/posts.html#album-tibet">
+                  <img class="post-cover" src="assets/images/albums/Tibet/cover.webp" alt="" loading="lazy" decoding="async" />
+                  <h3>Tibet</h3>
+                </a>
+              </article>
+              <article class="post-item">
+                <a href="pages/posts.html#album-qinhuangdao">
+                  <img class="post-cover" src="assets/images/albums/Qinhuangdao/cover.webp" alt="" loading="lazy" decoding="async" />
+                  <h3>Qinhuangdao</h3>
+                </a>
+              </article>
+              <article class="post-item">
+                <a href="pages/posts.html#album-haikou">
+                  <img class="post-cover" src="assets/images/albums/Haikou/cover.webp" alt="" loading="lazy" decoding="async" />
+                  <h3>Haikou</h3>
+                </a>
+              </article>
+              <article class="post-item">
+                <a href="pages/posts.html#album-experimental">
+                  <img class="post-cover" src="assets/images/albums/Experimental/cover.webp" alt="" loading="lazy" decoding="async" />
+                  <h3>Experimental</h3>
+                </a>
+              </article>
+            </div>
           </div>
-          <p style="margin: 28px 0 0">
-            <a class="text-link" href="pages/posts.html"
-              >Open posts and photos</a
-            >
-          </p>
+          <a class="text-link" href="pages/posts.html">Open posts and photos</a>
         </div>
       </section>
 
@@ -767,6 +826,7 @@
 
     <script src="assets/js/site.js?v=20261203-composed" defer></script>
     <script src="assets/js/paper-stream.js?v=20261213-cover-crops" defer></script>
+    <script src="assets/js/posts-pager.js?v=20261213-rows" defer></script>
     <script src="assets/js/home.js?v=20261203-composed" defer></script>
 
     <script type="text/javascript" id="c_n_script" src="assets/js/background-lines.js?v=20261203-composed" color="143,163,205" opacity="0.13" count="65" zindex="-1"></script>
