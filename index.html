@@ -73,9 +73,9 @@
     <link rel="stylesheet" href="assets/css/site.css?v=20261203-composed" />
     <link rel="stylesheet" href="assets/css/home.css?v=20261204-media" />
     <link rel="stylesheet" href="assets/css/atmosphere.css?v=20261203-composed" />
-    <link rel="stylesheet" href="assets/css/editorial.css?v=20261213-scales" />
+    <link rel="stylesheet" href="assets/css/editorial.css?v=20261213-cover-crops" />
     <link rel="stylesheet" href="assets/css/palette.css?v=20261203-palettes" />
-    <link rel="stylesheet" href="assets/css/research-index.css?v=20261213-black-tears" />
+    <link rel="stylesheet" href="assets/css/research-index.css?v=20261213-cover-crops" />
   </head>
   <body class="home-page">
     <a class="skip-link" href="#about-me">Skip to content</a>
@@ -353,43 +353,45 @@
 
           <div class="paper-exhibit" hidden>
             <div class="paper-stage" role="group" aria-label="Research papers" aria-describedby="tear-note">
-              <div class="eye-fragment">
-                <img
-                  src="assets/images/collage/research-eye.webp"
-                  width="1254"
-                  height="1254"
-                  loading="lazy"
-                  alt="A torn photograph of a woman looking up, shedding paper tears."
-                />
-              </div>
-              <div class="paper-stream">
-                <button class="paper-tear" type="button" aria-label="Show Little Red Dots" aria-controls="project-1" aria-pressed="true">
-                  <span class="paper-scrap" aria-hidden="true"></span>
-                </button>
-                <button class="paper-tear" type="button" aria-label="Show Clumpiness" aria-controls="project-2" aria-pressed="false">
-                  <span class="paper-scrap" aria-hidden="true"></span>
-                </button>
-                <button class="paper-tear" type="button" aria-label="Show SHAPE II" aria-controls="project-3" aria-pressed="false">
-                  <span class="paper-scrap" aria-hidden="true"></span>
-                </button>
-                <button class="paper-tear" type="button" aria-label="Show Assembly bias" aria-controls="project-4" aria-pressed="false">
-                  <span class="paper-scrap" aria-hidden="true"></span>
-                </button>
-                <button class="paper-tear" type="button" aria-label="Show Molecular clouds" aria-controls="project-5" aria-pressed="false">
-                  <span class="paper-scrap" aria-hidden="true"></span>
-                </button>
-                <button class="paper-tear" type="button" aria-label="Show SHAPE I" aria-controls="project-6" aria-pressed="false">
-                  <span class="paper-scrap" aria-hidden="true"></span>
-                </button>
-                <button class="paper-tear" type="button" aria-label="Show Star clusters" aria-controls="project-7" aria-pressed="false">
-                  <span class="paper-scrap" aria-hidden="true"></span>
-                </button>
-                <button class="paper-tear" type="button" aria-label="Show Early galaxies" aria-controls="project-8" aria-pressed="false">
-                  <span class="paper-scrap" aria-hidden="true"></span>
-                </button>
-                <button class="paper-tear" type="button" aria-label="Show Nitrogen" aria-controls="project-9" aria-pressed="false">
-                  <span class="paper-scrap" aria-hidden="true"></span>
-                </button>
+              <div class="paper-portrait">
+                <div class="eye-fragment">
+                  <img
+                    src="assets/images/collage/research-eye.webp"
+                    width="1254"
+                    height="1254"
+                    loading="lazy"
+                    alt="A torn photograph of a woman looking up, shedding paper tears."
+                  />
+                </div>
+                <div class="paper-stream">
+                  <button class="paper-tear" type="button" aria-label="Show Little Red Dots" aria-controls="project-1" aria-pressed="true">
+                    <span class="paper-scrap" aria-hidden="true"></span>
+                  </button>
+                  <button class="paper-tear" type="button" aria-label="Show Clumpiness" aria-controls="project-2" aria-pressed="false">
+                    <span class="paper-scrap" aria-hidden="true"></span>
+                  </button>
+                  <button class="paper-tear" type="button" aria-label="Show SHAPE II" aria-controls="project-3" aria-pressed="false">
+                    <span class="paper-scrap" aria-hidden="true"></span>
+                  </button>
+                  <button class="paper-tear" type="button" aria-label="Show Assembly bias" aria-controls="project-4" aria-pressed="false">
+                    <span class="paper-scrap" aria-hidden="true"></span>
+                  </button>
+                  <button class="paper-tear" type="button" aria-label="Show Molecular clouds" aria-controls="project-5" aria-pressed="false">
+                    <span class="paper-scrap" aria-hidden="true"></span>
+                  </button>
+                  <button class="paper-tear" type="button" aria-label="Show SHAPE I" aria-controls="project-6" aria-pressed="false">
+                    <span class="paper-scrap" aria-hidden="true"></span>
+                  </button>
+                  <button class="paper-tear" type="button" aria-label="Show Star clusters" aria-controls="project-7" aria-pressed="false">
+                    <span class="paper-scrap" aria-hidden="true"></span>
+                  </button>
+                  <button class="paper-tear" type="button" aria-label="Show Early galaxies" aria-controls="project-8" aria-pressed="false">
+                    <span class="paper-scrap" aria-hidden="true"></span>
+                  </button>
+                  <button class="paper-tear" type="button" aria-label="Show Nitrogen" aria-controls="project-9" aria-pressed="false">
+                    <span class="paper-scrap" aria-hidden="true"></span>
+                  </button>
+                </div>
               </div>
               <div class="paper-controls">
                 <p id="tear-note">Each tear represents one project.</p>
@@ -401,8 +403,10 @@
 
             <div class="paper-reader" aria-live="polite" aria-atomic="true">
               <article class="paper-card" id="project-1" aria-labelledby="paper-1">
-                <div class="paper-cover">
-                  <img src="assets/images/research/bh-star-evolution-continuous-envelope-poster-v8.webp" alt="Illustration of a black hole surrounded by a dense gas envelope." loading="lazy" />
+                <div class="paper-art">
+                  <div class="paper-cover">
+                    <img src="assets/images/research/bh-star-evolution-continuous-envelope-poster-v8.webp" alt="Illustration of a black hole surrounded by a dense gas envelope." loading="lazy" />
+                  </div>
                 </div>
                 <p class="paper-byline">Zihao Wang &amp; Kohei Inayoshi</p>
                 <h3 id="paper-1">How Little Red Dots Turn Blue: Evolution of Kelvin-Helmholtz Contracting Black Hole Envelopes and Observational Diagnostics</h3>
@@ -417,8 +421,10 @@
                 </div>
               </article>
               <article class="paper-card" id="project-2" aria-labelledby="paper-2" hidden>
-                <div class="paper-cover">
-                  <img src="assets/images/research/clumps.webp" alt="Young stars traced by patches of bright light in a distant galaxy." loading="lazy" />
+                <div class="paper-art">
+                  <div class="paper-cover">
+                    <img src="assets/images/research/clumps.webp" alt="Young stars traced by patches of bright light in a distant galaxy." loading="lazy" />
+                  </div>
                 </div>
                 <p class="paper-byline">Zihao Wang et al.</p>
                 <h3 id="paper-2">The THESAN-ZOOM project: clumpiness of high-redshift galaxies and its connection to bursty star formation</h3>
@@ -433,8 +439,10 @@
                 </div>
               </article>
               <article class="paper-card" id="project-3" aria-labelledby="paper-3" hidden>
-                <div class="paper-cover">
-                  <img src="assets/images/research/shape-ii-figure-1.png" alt="SHAPE II builds a library of galaxy spectra and matches it to the filters of another survey." loading="lazy" />
+                <div class="paper-art">
+                  <div class="paper-cover">
+                    <img class="ink-figure" src="assets/images/research/shape-ii-figure-1.png" alt="SHAPE II builds a library of galaxy spectra and matches it to the filters of another survey." loading="lazy" />
+                  </div>
                 </div>
                 <p class="paper-byline">Qikai Liu et al.</p>
                 <h3 id="paper-3">Bridging JWST deep fields and wide-area surveys: A scale-free SOM for galaxy parameter estimation across heterogeneous surveys</h3>
@@ -448,8 +456,10 @@
                 </div>
               </article>
               <article class="paper-card" id="project-4" aria-labelledby="paper-4" hidden>
-                <div class="paper-cover">
-                  <img src="assets/images/research/bias-cover.webp" alt="Little Red Dots and the surrounding galaxy distribution." loading="lazy" />
+                <div class="paper-art">
+                  <div class="paper-cover">
+                    <img src="assets/images/research/bias-cover.webp" alt="Little Red Dots and the surrounding galaxy distribution." loading="lazy" />
+                  </div>
                 </div>
                 <p class="paper-byline">Zihao Wang et al.</p>
                 <h3 id="paper-4">Halo assembly bias in the early Universe: a clustering probe of the origin of the Little Red Dots</h3>
@@ -464,9 +474,11 @@
                 </div>
               </article>
               <article class="paper-card" id="project-5" aria-labelledby="paper-5" hidden>
-                <div class="paper-cover sfe-diagram">
-                  <img src="assets/images/research/sfe.webp" alt="Star formation from the scale of a dark matter halo to a molecular cloud." loading="lazy" />
-                  <img src="assets/images/research/sfe.webp" alt="" loading="lazy" />
+                <div class="paper-art">
+                  <div class="paper-cover sfe-diagram">
+                    <img src="assets/images/research/sfe.webp" alt="Star formation from the scale of a dark matter halo to a molecular cloud." loading="lazy" />
+                    <img src="assets/images/research/sfe.webp" alt="" loading="lazy" />
+                  </div>
                 </div>
                 <p class="paper-byline">Zihao Wang et al.</p>
                 <h3 id="paper-5">The THESAN-ZOOM project: star formation efficiency from giant molecular clouds to galactic scale in high-redshift starbursts</h3>
@@ -481,8 +493,10 @@
                 </div>
               </article>
               <article class="paper-card" id="project-6" aria-labelledby="paper-6" hidden>
-                <div class="paper-cover">
-                  <img src="assets/images/research/shape1.webp" alt="SHAPE I maps galaxy colours to a library of spectral energy distributions." loading="lazy" />
+                <div class="paper-art">
+                  <div class="paper-cover">
+                    <img class="ink-figure" src="assets/images/research/shape1.webp" alt="SHAPE I maps galaxy colours to a library of spectral energy distributions." loading="lazy" />
+                  </div>
                 </div>
                 <p class="paper-byline">Zihao Wang et al.</p>
                 <h3 id="paper-6">SHAPE: I. A SOM-SED hybrid approach for efficient galaxy parameter estimation leveraging JWST</h3>
@@ -497,8 +511,10 @@
                 </div>
               </article>
               <article class="paper-card" id="project-7" aria-labelledby="paper-7" hidden>
-                <div class="paper-cover">
-                  <img src="assets/images/research/thesan-zoom-still.webp" alt="A star-forming region in a THESAN-ZOOM simulation." loading="lazy" />
+                <div class="paper-art">
+                  <div class="paper-cover">
+                    <img src="assets/images/research/thesan-zoom-still.webp" alt="A star-forming region in a THESAN-ZOOM simulation." loading="lazy" />
+                  </div>
                 </div>
                 <p class="paper-byline">William McClymont et al.</p>
                 <h3 id="paper-7">Globular cluster abundance patterns inherited from giant molecular clouds</h3>
@@ -513,8 +529,10 @@
                 </div>
               </article>
               <article class="paper-card" id="project-8" aria-labelledby="paper-8" hidden>
-                <div class="paper-cover">
-                  <img src="assets/images/research/research-thesan-poster.webp" alt="Gas structure in a simulated galaxy at redshift 16." loading="lazy" />
+                <div class="paper-art">
+                  <div class="paper-cover">
+                    <img src="assets/images/research/research-thesan-poster.webp" alt="Gas structure in a simulated galaxy at redshift 16." loading="lazy" />
+                  </div>
                 </div>
                 <p class="paper-byline">Xuejian Shen et al.</p>
                 <h3 id="paper-8">The THESAN-ZOOM project: star formation efficiencies in high-redshift galaxies</h3>
@@ -529,8 +547,10 @@
                 </div>
               </article>
               <article class="paper-card" id="project-9" aria-labelledby="paper-9" hidden>
-                <div class="paper-cover">
-                  <img src="assets/images/research/thesan-zoom-still.webp" alt="Gas surrounding a young galaxy in THESAN-ZOOM." loading="lazy" />
+                <div class="paper-art">
+                  <div class="paper-cover">
+                    <img src="assets/images/research/thesan-zoom-still.webp" alt="Gas surrounding a young galaxy in THESAN-ZOOM." loading="lazy" />
+                  </div>
                 </div>
                 <p class="paper-byline">William McClymont et al.</p>
                 <h3 id="paper-9">The THESAN-ZOOM project: mystery N/O more - uncovering the origin of peculiar chemical abundances and a not-so-fundamental metallicity relation at 3 &lt; z &lt; 12</h3>
@@ -746,7 +766,7 @@
     </footer>
 
     <script src="assets/js/site.js?v=20261203-composed" defer></script>
-    <script src="assets/js/paper-stream.js?v=20261213-black-tears" defer></script>
+    <script src="assets/js/paper-stream.js?v=20261213-cover-crops" defer></script>
     <script src="assets/js/home.js?v=20261203-composed" defer></script>
 
     <script type="text/javascript" id="c_n_script" src="assets/js/background-lines.js?v=20261203-composed" color="143,163,205" opacity="0.13" count="65" zindex="-1"></script>

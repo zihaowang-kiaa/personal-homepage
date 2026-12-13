@@ -374,6 +374,33 @@ html {
   display: block;
   cursor: zoom-in;
 }
+.figure-viewer {
+  width: min(96vw, 2700px);
+  max-width: none;
+  max-height: 94dvh;
+  color: var(--ink);
+  background: #000;
+  border: 1px solid var(--line);
+  padding: 0;
+}
+.figure-viewer::backdrop { background: #000c; }
+.figure-viewer form { text-align: right; }
+.figure-viewer button {
+  width: 44px;
+  height: 44px;
+  font: 24px var(--utility);
+  cursor: pointer;
+  color: inherit;
+  background: none;
+  border: 0;
+}
+.figure-scroll { overflow: auto; max-height: calc(94dvh - 46px); }
+.research-page .figure-scroll img {
+  max-width: none;
+  width: auto;
+  height: auto;
+  margin-inline: auto;
+}
 .research-page .work-papers {
   display: flex;
   flex-wrap: wrap;

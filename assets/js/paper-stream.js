@@ -83,6 +83,16 @@
     update();
   });
   drops.forEach((drop, index) => {
+    // Reuse the card's actual cover, including its ink treatment and map layers.
+    const paper = document.getElementById(drop.getAttribute('aria-controls'));
+    const crop = paper.querySelector('.paper-cover').cloneNode(true);
+    crop.classList.replace('paper-cover', 'tear-crop');
+    crop.querySelectorAll('img').forEach(img => {
+      img.alt = '';
+      img.draggable = false;
+    });
+    drop.querySelector('.paper-scrap').append(crop);
+
     // A falling paper passing beneath a stationary cursor must keep moving.
     drop.addEventListener('pointermove', event => {
       if (!over && event.pointerType === 'mouse') { over = true; update(); }

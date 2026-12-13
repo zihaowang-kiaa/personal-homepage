@@ -1,18 +1,21 @@
 /* The original torn portrait is also the coordinate system for the stream. */
 .paper-exhibit:not([hidden]) {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  align-items: start;
-  gap: clamp(40px, 7vw, 110px);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.02fr);
+  align-items: stretch;
+  gap: clamp(32px, 5vw, 80px);
   margin-bottom: clamp(44px, 6vw, 88px);
 }
 .paper-stage {
   position: relative;
   container-type: inline-size;
   isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
   width: 100%;
-  max-width: 570px;
 }
+.paper-portrait { position: relative; }
 .eye-fragment img {
   width: 100%;
   height: auto;
@@ -26,10 +29,10 @@
 }
 .paper-tear {
   position: absolute;
-  width: clamp(40px, 10.5cqi, 60px);
+  width: clamp(44px, 10.5cqi, 60px);
   left: 0;
   top: 0;
-  aspect-ratio: .74;
+  height: clamp(54px, 14cqi, 80px);
   background: transparent;
   border: 0;
   padding: 0;
@@ -42,10 +45,35 @@
 .paper-scrap {
   position: absolute;
   inset: 0;
+  margin: auto;
+  height: 100%;
+  aspect-ratio: .48;
+  overflow: hidden;
   background: #000;
+  pointer-events: none;
   clip-path: polygon(52% 0,55% 7%,57% 8%,61% 17%,64% 19%,68% 27%,74% 31%,76% 35%,81% 39%,84% 44%,89% 47%,91% 52%,94% 54%,98% 62%,97% 66%,100% 68%,97% 73%,96% 78%,92% 82%,90% 87%,84% 88%,79% 93%,72% 95%,69% 94%,62% 99%,54% 98%,48% 100%,39% 99%,36% 97%,30% 97%,23% 93%,21% 94%,14% 89%,11% 83%,7% 82%,3% 75%,4% 72%,1% 70%,2% 65%,0 62%,5% 53%,10% 49%,11% 45%,19% 39%,23% 34%,27% 32%,33% 26%,34% 22%,39% 19%,44% 11%,47% 10%);
   transition: scale .2s;
 }
+/* Focus on a feature within each cover without stretching the source.
+   The button stays wider than the clipped scrap for pointer and touch input. */
+.tear-crop {
+  position: absolute;
+  left: 50%;
+  top: 58%;
+  width: var(--crop-width, 480%);
+  transform: translate(var(--crop-x, -50%), var(--crop-y, -50%));
+}
+.tear-crop img { display: block; width: 100%; height: auto; }
+.paper-tear[aria-controls="project-1"] { --crop-width: 530%; --crop-y: -53%; }
+.paper-tear[aria-controls="project-2"] { --crop-width: 850%; --crop-x: -91%; --crop-y: -40%; }
+.paper-tear[aria-controls="project-3"] { --crop-width: 1520%; --crop-x: -49%; --crop-y: -34%; }
+.paper-tear[aria-controls="project-4"] { --crop-width: 1180%; --crop-x: -34%; --crop-y: -24%; }
+.paper-tear[aria-controls="project-4"] .tear-crop { filter: brightness(2.8) contrast(1.18); }
+.paper-tear[aria-controls="project-5"] { --crop-width: 790%; --crop-x: -24%; --crop-y: -58%; }
+.paper-tear[aria-controls="project-6"] { --crop-width: 1480%; --crop-x: -29%; --crop-y: -59%; }
+.paper-tear[aria-controls="project-7"] { --crop-x: -48%; }
+.paper-tear[aria-controls="project-8"] { --crop-x: -52%; }
+.paper-tear[aria-controls="project-9"] { --crop-width: 610%; --crop-x: -63%; --crop-y: -52%; }
 .paper-scrap::after {
   content: "";
   position: absolute;
@@ -53,9 +81,8 @@
   background: url('../images/effects/grain.svg');
   opacity: .12;
 }
-.paper-tear:nth-child(even) .paper-scrap { transform: scaleX(-1); }
 .paper-tear[aria-pressed="true"] {
-  filter: drop-shadow(0 0 1px #fff) drop-shadow(1px 2px 2px #000a);
+  filter: drop-shadow(0 0 1.5px #fff) drop-shadow(1px 2px 2px #000a);
 }
 .paper-tear:is(:hover, :focus-visible) .paper-scrap { scale: 1.1; }
 .paper-controls {
@@ -83,16 +110,36 @@
 }
 .paper-controls .paper-play { font-size: 14px; }
 .paper-controls button:hover { color: var(--project-hover); }
-.paper-reader { min-width: 0; }
-.paper-card {
+.paper-reader {
+  display: grid;
+  min-width: 0;
+  border: 1px solid rgba(239, 234, 226, .36);
+  background: #000;
+  padding: clamp(17px, 1.85vw, 28px);
+}
+.paper-card:not([hidden]) {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
   color: var(--ink);
   scroll-margin-top: 16px;
 }
+.paper-art {
+  flex: 1 0 auto;
+  container-type: size;
+  display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  place-items: center;
+  min-height: clamp(145px, 15vw, 230px);
+}
 .paper-cover {
   width: 100%;
+  height: 100%;
+}
+.paper-cover.sfe-diagram {
+  width: min(100%, 177.7778cqh);
+  height: auto;
   aspect-ratio: 16 / 9;
-  position: relative;
-  background: #000;
 }
 .paper-cover img {
   display: block;
@@ -102,7 +149,7 @@
 }
 .paper-card h3 {
   margin: 9px 0;
-  font: 700 clamp(23px, 2vw, 29px)/1.13 var(--editorial);
+  font: 700 clamp(21px, 1.78vw, 27px)/1.14 var(--editorial);
   text-wrap: pretty;
 }
 .paper-card p, .paper-links {
@@ -110,18 +157,25 @@
   font: 14px/1.5 var(--utility);
   color: var(--muted);
 }
-.paper-card .paper-byline { margin-top: 20px; color: var(--project-hover); }
+.paper-card .paper-byline { margin-top: 17px; color: var(--project-hover); }
 .paper-card ul {
-  margin: 16px 0 6px;
+  margin: 14px 0 5px;
   padding-left: 1.05em;
   color: var(--muted);
-  font: 17px/1.45 var(--editorial);
+  font: clamp(16px, 1.2vw, 17px)/1.42 var(--editorial);
 }
 .paper-card li + li { margin-top: 6px; }
 .paper-card li::marker { color: var(--project-hover); }
 .paper-links { display: flex; flex-wrap: wrap; gap: 0 22px; margin-top: 10px; }
 .paper-links a { color: var(--ink); padding: 10px 0; border-bottom: 1px solid var(--accent-line); }
 .paper-links a:hover { color: var(--project-hover); }
+@media (min-width: 761px) and (max-width: 1150px) {
+  .paper-stage { justify-content: center; }
+  .paper-card ul { margin-top: 10px; }
+  .paper-card h3 { margin-block: 7px; }
+  .paper-links { margin-top: 4px; }
+  .paper-controls p { font-size: 16px; }
+}
 @media (max-width: 760px) {
   .paper-exhibit:not([hidden]) {
     grid-template-columns: minmax(0, 1fr);
@@ -129,6 +183,7 @@
     max-width: 520px;
     margin-inline: auto;
   }
+  .paper-art { aspect-ratio: 16 / 9; width: 100%; min-height: 0; }
   .paper-stage { max-width: 365px; margin-inline: auto; }
   .paper-controls p { font-size: 16px; }
 }

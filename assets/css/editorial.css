@@ -92,6 +92,9 @@ body:is(.home-page, .journal-page, .publications-page, .research-page) {
   position: relative;
   background: black;
 }
+.ink-figure {
+  filter: invert(1) hue-rotate(180deg) brightness(1.35);
+}
 .sfe-diagram img:first-child {
   filter: invert(1) hue-rotate(180deg);
 }

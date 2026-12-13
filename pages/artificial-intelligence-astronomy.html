@@ -33,9 +33,9 @@
     />
     <link rel="icon" href="data:," />
     <link rel="stylesheet" href="../assets/css/site.css?v=20261203-composed" />
-    <link rel="stylesheet" href="../assets/css/research.css?v=20261213-fields" />
+    <link rel="stylesheet" href="../assets/css/research.css?v=20261213-dark" />
     <link rel="stylesheet" href="../assets/css/atmosphere.css?v=20261203-composed" />
-    <link rel="stylesheet" href="../assets/css/editorial.css?v=20261213-authors" />
+    <link rel="stylesheet" href="../assets/css/editorial.css?v=20261213-cover-crops" />
     <link rel="stylesheet" href="../assets/css/palette.css?v=20261203-palettes" />
   </head>
   <body class="research-page research-ai">
@@ -87,6 +87,7 @@
 
           <div class="data-map" aria-label="SHAPE methodology visual">
             <img
+              class="ink-figure"
               src="../assets/images/research/shape1.webp"
               alt="SHAPE methodology image"
             />
@@ -110,10 +111,17 @@
           <div class="work-grid">
             <article class="work-card" id="shape">
               <figure class="work-cover">
-                <img
-                  src="../assets/images/research/shape1.webp"
-                  alt="SHAPE SOM-SED hybrid approach visual"
-                />
+                <a
+                  class="figure-zoom"
+                  href="../assets/images/research/shape1.webp"
+                  aria-label="Enlarge the SHAPE I diagram"
+                >
+                  <img
+                    class="ink-figure"
+                    src="../assets/images/research/shape1.webp"
+                    alt="SHAPE SOM-SED hybrid approach visual"
+                  />
+                </a>
               </figure>
               <div class="work-body">
                 <p class="work-type">SHAPE I / JWST-calibrated estimator</p>
@@ -184,6 +192,7 @@
                   aria-label="Open SHAPE II Figure 1 at full resolution"
                 >
                   <img
+                    class="ink-figure"
                     src="../assets/images/research/shape-ii-figure-1.png"
                     width="2660"
                     height="1320"
@@ -233,9 +242,13 @@
       </section>
     </main>
 
+    <dialog class="figure-viewer" aria-label="Enlarged research diagram">
+      <form method="dialog"><button autofocus aria-label="Close diagram">×</button></form>
+      <div class="figure-scroll" tabindex="0"></div>
+    </dialog>
     <footer>Zihao Wang / Artificial intelligence for astronomy.</footer>
 
     <script src="../assets/js/site.js?v=20261203-composed" defer></script>
-    <script src="../assets/js/research.js?v=20261203-composed" defer></script>
+    <script src="../assets/js/research.js?v=20261213-dark" defer></script>
   </body>
 </html>
