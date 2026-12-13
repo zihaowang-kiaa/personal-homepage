@@ -33,15 +33,15 @@
     />
     <link rel="icon" href="data:," />
     <link rel="stylesheet" href="../assets/css/site.css?v=20261203-composed" />
-    <link rel="stylesheet" href="../assets/css/research.css?v=20261203-composed" />
+    <link rel="stylesheet" href="../assets/css/research.css?v=20261213-fields" />
     <link rel="stylesheet" href="../assets/css/atmosphere.css?v=20261203-composed" />
-    <link rel="stylesheet" href="../assets/css/editorial.css?v=20261203-palettes" />
+    <link rel="stylesheet" href="../assets/css/editorial.css?v=20261213-authors" />
     <link rel="stylesheet" href="../assets/css/palette.css?v=20261203-palettes" />
   </head>
   <body class="research-page research-black-holes">
     <a class="skip-link" href="#main">Skip to content</a>
 
-    <a class="back-link" href="../index.html#projects">Back to projects</a>
+    <a class="back-link" href="../index.html#projects">Back to research</a>
 
     <details class="project-menu">
       <summary>Research Projects</summary>
@@ -72,12 +72,21 @@
             <p class="kicker">Project 01 / High-redshift AGN</p>
             <h1>High-redshift Black Holes and AGNs</h1>
             <p class="subtitle">
-              This project studies the origin and evolution of Little Red Dots.
-              It also investigates AGN accretion histories using
-              radiation-hydrodynamics simulations.
+              How did the first supermassive black holes grow so large in less
+              than a billion years? Distant quasars show us how massive they
+              became, but not how much of that mass came from their seeds and
+              how much from accretion. JWST’s Little Red Dots may reveal an
+              earlier stage of that growth.
+            </p>
+            <p class="subtitle">
+              I study what the clustering of Little Red Dots can tell us about
+              where black hole seeds formed, and how their colours change as the
+              gas supply dwindles. With LUMINA, a radiation hydrodynamics
+              simulation, I also investigate how the ionized gas around active
+              galactic nuclei records their past accretion.
             </p>
             <p class="advisor-line">
-              The LRD project is developed with
+              I work on Little Red Dots with
               <a
                 href="https://inayoshi0328.wixsite.com/kohei-inayoshi"
                 target="_blank"
@@ -90,14 +99,8 @@
                 target="_blank"
                 rel="noopener noreferrer"
                 >Prof. Fangzhou Jiang</a
-              >. The simulation project is being developed with Xuejian Shen.
+              >, and on LUMINA with <a href="https://shenxuejian.com/" target="_blank" rel="noopener noreferrer">Xuejian Shen</a>.
             </p>
-            <div class="hero-actions" aria-label="Project shortcuts">
-              <a class="text-link" href="#little-red-dots">Little Red Dots</a>
-              <a class="text-link" href="#agn-histories"
-                >AGN accretion histories</a
-              >
-            </div>
           </div>
 
           <div
@@ -117,54 +120,13 @@
             ></video>
           </div>
         </div>
-
-        <div class="hero-ticker">
-          <a href="#little-red-dots">
-            <span>Project 1</span>
-            Little Red Dots
-          </a>
-          <a href="#agn-histories">
-            <span>Project 2</span>
-            AGN accretion histories in simulations
-          </a>
-        </div>
-      </section>
-
-      <section id="projects">
-        <div class="section-inner">
-          <div class="section-head compact-head">
-            <p>Projects</p>
-          </div>
-          <div class="major-grid">
-            <article class="major-card">
-              <p class="eyebrow">Project 1</p>
-              <h3>Little Red Dots</h3>
-              <p>
-                This project studies LRD formation and evolution, from
-                halo-scale initial conditions to nuclear black-hole envelopes.
-              </p>
-              <a class="source-link" href="#little-red-dots">View project</a>
-            </article>
-
-            <article class="major-card">
-              <p class="eyebrow">Project 2</p>
-              <h3>AGN accretion histories in simulations</h3>
-              <p>
-                This project connects simulated SMBH accretion histories
-                to hydrogen and helium proximity zones and the evolving
-                intergalactic medium.
-              </p>
-              <a class="source-link" href="#agn-histories">View project</a>
-            </article>
-          </div>
-        </div>
       </section>
 
       <section class="project-section" id="little-red-dots">
         <div class="section-inner">
           <div class="project-title">
             <div>
-              <p class="eyebrow">Project 1 / Little Red Dots</p>
+              <p class="eyebrow">Little Red Dots</p>
               <h2>Origin and evolution of LRDs</h2>
               <p>
                 JWST has revealed compact sources with blue UV emission, red
@@ -179,7 +141,7 @@
           </div>
 
           <div class="work-grid">
-            <article class="work-card">
+            <article class="work-card" id="assembly-bias">
               <figure class="work-cover">
                 <img
                   src="../assets/images/research/bias-cover.webp"
@@ -190,7 +152,7 @@
                 <p class="work-type">Initial condition for LRD</p>
                 <h3>Halo assembly bias in the early Universe</h3>
                 <p class="authors">
-                  Author list: <strong>Zihao Wang</strong>, Fangzhou Jiang, Haonan Zheng, Xuejian Shen, Zixiang Jia, Luis C. Ho, Kohei Inayoshi, Linhua Jiang
+                  Author list: <strong>Zihao Wang</strong>, Fangzhou Jiang, Haonan Zheng, <a href="https://shenxuejian.com/" target="_blank" rel="noopener noreferrer">Xuejian Shen</a>, Zixiang Jia, Luis C. Ho, Kohei Inayoshi, Linhua Jiang
                 </p>
                 <p>
                   Assembly bias provides a way to test whether competing LRD
@@ -227,7 +189,7 @@
               </div>
             </article>
 
-            <article class="work-card">
+            <article class="work-card" id="red-to-blue">
               <figure class="work-cover">
                 <img
                   src="../assets/images/research/bhe-cover.webp"
@@ -272,10 +234,7 @@
         <div class="section-inner">
           <div class="project-title">
             <div>
-              <p class="eyebrow">
-                Project 2 / Tracking AGN accretion history in
-                radiation-hydrodynamics simulations
-              </p>
+              <p class="eyebrow">AGN accretion histories</p>
               <h2>
                 SMBH growth and AGN feedback
               </h2>
@@ -297,7 +256,7 @@
                 proximity zones
               </h3>
               <p class="authors">
-                Author list: <strong>Zihao Wang</strong>, Xuejian Shen
+                Author list: <strong>Zihao Wang</strong>, <a href="https://shenxuejian.com/" target="_blank" rel="noopener noreferrer">Xuejian Shen</a>
               </p>
               <figure class="proximity-figure"><video data-ambient controls autoplay loop muted playsinline preload="metadata" poster="../assets/images/research/lumina-agn-poster.webp" aria-label="LUMINA simulation of cosmic gas and AGN ionization"><source src="../assets/videos/lumina-agn-3d-web.mp4" type="video/mp4"></video></figure>
               <p>

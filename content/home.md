@@ -23,7 +23,7 @@ Ordinary image previews may be cropped; quantitative figures and scientific movi
 
 Zihao Wang
 
-I study how early galaxies and black holes grow. Astronomy Ph.D. student at Peking University / KIAA, supervised by Prof. Kohei Inayoshi.
+I am an astronomy Ph.D. student at [Peking University](https://astro.pku.edu.cn/) / KIAA, supervised by [Prof. Kohei Inayoshi](https://inayoshi0328.wixsite.com/kohei-inayoshi). I study how early galaxies and black holes form and grow.
 
 ## About Me
 
@@ -33,17 +33,19 @@ My research follows stars, galaxies, and supermassive black holes through the fi
 
 ## Research
 
+Each falling paper tear represents one paper, with its own short label and bibliographic card. Keep the three research fields below the [eye collage](../docs/media/research-eye.md) as independent links to their project pages.
+
 ### Black holes & AGNs
 
-From black hole seeds and Little Red Dots to AGN proximity zones in LUMINA.
+Little Red Dots, black hole seeding, AGN stochasticity, LUMINA
 
 ### The first galaxies
 
-Exploring how galaxies form during reionization with THESAN-ZOOM.
+First galaxies, first stars, epoch of reionization, Thesan-Zoom
 
 ### Machine learning
 
-Developing methods to interpret astronomical surveys.
+Machine Learning, big data, JWST, CSST
 
 ## Posts & photos
 

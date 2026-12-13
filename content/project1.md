@@ -8,6 +8,10 @@
 
 [high-redshift-black-holes-agns.html](../pages/high-redshift-black-holes-agns.html)
 
+How did the first supermassive black holes grow so large in less than a billion years? Distant quasars show us how massive they became, but not how much of that mass came from their seeds and how much from accretion. JWST’s Little Red Dots may reveal an earlier stage of that growth.
+
+I study what the clustering of Little Red Dots can tell us about where black hole seeds formed, and how their colours change as the gas supply dwindles. With LUMINA, a radiation hydrodynamics simulation, I also investigate how the ionized gas around active galactic nuclei records their past accretion.
+
 **Design note:**
 
 This is a project page, not an explanatory essay page. The page should present two parallel main projects under the broader research area of high-redshift black holes and AGNs. Do not over-emphasize Little Red Dots as the only project. Keep sections tied directly to project entries, sub-work, authors, covers, and references.
@@ -84,7 +88,7 @@ Cover: [artistic rendering](../assets/images/research/proximity-zones-z6-art.png
 
 Original scientific figure: [高清 PNG](../assets/images/research/proximity-zones-z6-highres.png), rendered directly from `main_z6.pdf` at 5814 × 6000 pixels. The original colormaps, values, labels, and scale bars are unchanged.
 
-Key authors: Zihao Wang, Xuejian Shen
+Key authors: Zihao Wang, [Xuejian Shen](https://shenxuejian.com/)
 
 AGN proximity zones provide a direct probe of both the ionization state of the IGM and the recent growth history of SMBHs. However, their interpretation is complicated by AGN variability, finite lifetime, environmental ionization from nearby galaxies and AGN, and line-of-sight density fluctuations.
 

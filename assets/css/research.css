@@ -153,7 +153,7 @@ html {
 .research-page .hero {
   position: relative;
   padding-top: 154px;
-  padding-bottom: 0;
+  padding-bottom: 70px;
 }
 .research-page .hero-inner {
   display: grid;
@@ -188,6 +188,9 @@ html {
   color: var(--muted);
   font-size: 16px;
   line-height: 1.85;
+}
+.research-page .subtitle + .subtitle {
+  margin-top: 16px;
 }
 .research-page .advisor-line {
   margin-top: 18px;
@@ -271,33 +274,6 @@ html {
   font: 400 14px/1.6 "Helvetica Neue", Helvetica, Arial, sans-serif;
   letter-spacing: normal;
 }
-.research-page .hero-ticker {
-  width: min(100%, var(--max));
-  margin: 70px auto 0;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  border-top: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
-}
-.research-page .hero-ticker a {
-  display: grid;
-  gap: 8px;
-  padding: 25px 24px 25px 0;
-  font-size: 14px;
-}
-.research-page .hero-ticker a + a {
-  padding-left: 35px;
-  border-left: 1px solid var(--line);
-}
-.research-page .hero-ticker span {
-  color: var(--dim);
-  font: 400 14px/1.5 "Helvetica Neue", Helvetica, Arial, sans-serif;
-  letter-spacing: normal;
-  text-transform: none;
-}
-.research-page .hero-ticker a:hover {
-  color: var(--cyan);
-}
 .research-page .section-head {
   display: grid;
   grid-template-columns: 1fr 2fr;
@@ -318,29 +294,21 @@ html {
   display: block;
   margin-bottom: 28px;
 }
-.research-page .major-grid,
-.research-page .route-grid,
 .research-page .related-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 55px;
 }
-.research-page .major-card,
-.research-page .route-card,
 .research-page .related-card,
 .research-page .sim-card {
   padding: 30px 0;
   border-top: 1px solid var(--line);
 }
-.research-page .major-card h3,
-.research-page .route-card h3,
 .research-page .sim-card h3 {
   max-width: 28ch;
   font-size: clamp(28px, 2.5vw, 36px);
   line-height: 1.17;
 }
-.research-page .major-card p:not(.eyebrow),
-.research-page .route-card p:not(.eyebrow),
 .research-page .related-card p:not(.eyebrow),
 .research-page .sim-card > p:not(.eyebrow),
 .research-page .project-title > div > p:not(.eyebrow) {
@@ -401,6 +369,36 @@ html {
   width: 100%;
   height: auto;
   object-fit: contain;
+}
+.research-page .figure-zoom {
+  display: block;
+  cursor: zoom-in;
+}
+.research-page .work-papers {
+  display: grid;
+  gap: 8px;
+}
+.research-page .work-papers a {
+  justify-content: space-between;
+}
+/* Only reverse the paper and ink. Keep the three simulation maps in
+   their original colours at their measured positions on the 1600 × 900 slide. */
+.sfe-diagram {
+  position: relative;
+  background: black;
+}
+.sfe-diagram img:first-child {
+  filter: invert(1) hue-rotate(180deg);
+}
+.sfe-diagram img + img {
+  position: absolute;
+  inset: 0;
+  --maps:
+    radial-gradient(ellipse 10.2% 18.1% at 11.25% 20.4%, black 99%, transparent 100%),
+    radial-gradient(ellipse 10.2% 18.1% at 24% 58.4%, black 99%, transparent 100%),
+    radial-gradient(ellipse 10% 17.8% at 45.9% 80.2%, black 99%, transparent 100%);
+  -webkit-mask-image: var(--maps);
+  mask-image: var(--maps);
 }
 .research-page .work-body {
   min-width: 0;
@@ -489,9 +487,6 @@ html {
   font: 400 14px/1.7 "Helvetica Neue", Helvetica, Arial, sans-serif;
   letter-spacing: normal;
 }
-.research-ai .hero {
-  padding-bottom: 70px;
-}
 @media (min-width: 1500px) {
   .research-page .hero {
     padding-top: 180px;
@@ -536,8 +531,6 @@ html {
     grid-template-columns: 1fr;
     gap: 15px;
   }
-  .research-page .major-grid,
-  .research-page .route-grid,
   .research-page .related-grid {
     gap: 30px;
   }
@@ -582,20 +575,6 @@ html {
   .research-page .hero-actions {
     gap: 8px 22px;
   }
-  .research-page .hero-ticker {
-    margin-top: 45px;
-    grid-template-columns: 1fr;
-  }
-  .research-page .hero-ticker a {
-    padding: 20px 0;
-  }
-  .research-page .hero-ticker a + a {
-    padding-left: 0;
-    border-left: 0;
-    border-top: 1px solid var(--line);
-  }
-  .research-page .major-grid,
-  .research-page .route-grid,
   .research-page .related-grid {
     grid-template-columns: 1fr;
     gap: 18px;

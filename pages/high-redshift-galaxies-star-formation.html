@@ -33,15 +33,15 @@
     />
     <link rel="icon" href="data:," />
     <link rel="stylesheet" href="../assets/css/site.css?v=20261203-composed" />
-    <link rel="stylesheet" href="../assets/css/research.css?v=20261203-composed" />
+    <link rel="stylesheet" href="../assets/css/research.css?v=20261213-fields" />
     <link rel="stylesheet" href="../assets/css/atmosphere.css?v=20261203-composed" />
-    <link rel="stylesheet" href="../assets/css/editorial.css?v=20261203-palettes" />
+    <link rel="stylesheet" href="../assets/css/editorial.css?v=20261213-authors" />
     <link rel="stylesheet" href="../assets/css/palette.css?v=20261203-palettes" />
   </head>
   <body class="research-page research-galaxies">
     <a class="skip-link" href="#main">Skip to content</a>
 
-    <a class="back-link" href="../index.html#projects">Back to projects</a>
+    <a class="back-link" href="../index.html#projects">Back to research</a>
 
     <details class="project-menu">
       <summary>Research Projects</summary>
@@ -72,16 +72,17 @@
             <p class="kicker">Project 02 / Cosmic dawn simulations</p>
             <h1>High-redshift Galaxies and Star Formation</h1>
             <p class="subtitle">
-              This project studies star formation in early galaxies across
-              interstellar, circumgalactic, and cosmological scales.
+              The first stars lit up young galaxies and helped reionize the gas
+              between them. Some of the earliest galaxies seen by JWST are
+              remarkably bright. Did they form stars more efficiently, or are we
+              catching them during brief bursts of star formation?
             </p>
-            <div class="hero-actions" aria-label="Project shortcuts">
-              <a class="text-link" href="#research-directions">Directions</a>
-              <a class="text-link" href="#thesan-zoom-projects"
-                >THESAN-ZOOM projects</a
-              >
-
-            </div>
+            <p class="subtitle">
+              I use THESAN-ZOOM simulations to follow gas from galaxies into the
+              dense molecular clouds where stars form. I also study how bursts
+              of star formation and feedback change the clumps we see at
+              different wavelengths.
+            </p>
           </div>
 
           <div class="simulation-window">
@@ -97,38 +98,6 @@
             <p class="credit-line">Video credit: THESAN-ZOOM Simulations.</p>
           </div>
         </div>
-
-        <div class="hero-ticker">
-          <a href="#thesan-zoom-projects">
-            <span>Project route 1</span>
-            THESAN-ZOOM projects
-          </a>
-
-        </div>
-      </section>
-
-      <section id="research-directions">
-        <div class="section-inner">
-          <div class="section-head">
-            <p>Research directions</p>
-            <h2>
-              High-redshift galaxy formation
-            </h2>
-          </div>
-
-          <div class="route-grid">
-            <article class="route-card">
-              <p class="eyebrow">Project route 1 / THESAN-ZOOM projects</p>
-              <h3>High-redshift galaxy formation.</h3>
-              <p>
-                This project studies dense gas, giant molecular clouds, feedback,
-                and wavelength-dependent morphology in early galaxies.
-              </p>
-              <a class="source-link" href="#thesan-zoom-projects">View work</a>
-            </article>
-
-          </div>
-        </div>
       </section>
 
       <section id="thesan-zoom-projects">
@@ -139,12 +108,16 @@
           </div>
 
           <div class="work-grid">
-            <article class="work-card">
+            <article class="work-card" id="star-formation-efficiency">
               <figure class="work-cover">
-                <img
-                  src="../assets/images/research/sfe.webp"
-                  alt="Cover image for star formation efficiency in THESAN-ZOOM"
-                />
+                <div class="sfe-diagram">
+                  <img
+                    src="../assets/images/research/sfe.webp"
+                    width="1600" height="900"
+                    alt="Measures of star formation efficiency in THESAN-ZOOM at the scale of a halo, a galaxy and a giant molecular cloud."
+                  />
+                  <img src="../assets/images/research/sfe.webp" alt="" />
+                </div>
               </figure>
               <div class="work-body">
                 <p class="work-type">Published / galaxy and cloud scales</p>
@@ -153,7 +126,7 @@
                   redshift
                 </h3>
                 <p class="authors">
-                  Author list: <strong>Zihao Wang</strong>, Xuejian Shen, Mark
+                  Author list: <strong>Zihao Wang</strong>, <a href="https://shenxuejian.com/" target="_blank" rel="noopener noreferrer">Xuejian Shen</a>, Mark
                   Vogelsberger, Hui Li, Rahul Kannan, Ewald Puchwein, Aaron
                   Smith, Josh Borrow, Enrico Garaldi, Laura Keating, Oliver
                   Zier, William McClymont, Sandro Tacchella, Yang Ni, Lars
@@ -188,17 +161,30 @@
                     global SFR-surface density relation.
                   </li>
                 </ul>
-                <a
-                  class="source-link"
-                  href="https://scixplorer.org/abs/2025MNRAS.544.2675W/abstract"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >Read the paper</a
-                >
+                <div class="work-papers">
+                  <a
+                    class="source-link"
+                    href="https://scixplorer.org/abs/2025MNRAS.544.2675W/abstract"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    The THESAN-ZOOM project: star formation efficiency from giant
+                    molecular clouds to galactic scale in high-redshift starbursts
+                  </a>
+                  <a
+                    class="source-link"
+                    href="https://scixplorer.org/abs/2026MNRAS.545f2119S/abstract"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    The THESAN-ZOOM project: star formation efficiencies in
+                    high-redshift galaxies
+                  </a>
+                </div>
               </div>
             </article>
 
-            <article class="work-card">
+            <article class="work-card" id="clumpiness">
               <figure class="work-cover">
                 <img
                   src="../assets/images/research/clumps.webp"
@@ -212,7 +198,7 @@
                   models
                 </h3>
                 <p class="authors">
-                  Author list: <strong>Zihao Wang</strong>, Xuejian Shen, Rahul
+                  Author list: <strong>Zihao Wang</strong>, <a href="https://shenxuejian.com/" target="_blank" rel="noopener noreferrer">Xuejian Shen</a>, Rahul
                   Kannan, Ewald Puchwein, Aaron Smith, Josh Borrow, Enrico
                   Garaldi, Laura Keating, Mark Vogelsberger, Oliver Zier,
                   William McClymont, Sandro Tacchella, Fangzhou Jiang, Hui Li,
@@ -266,7 +252,7 @@
             </div>
 
             <div class="related-grid">
-              <article class="related-card">
+              <article class="related-card" id="nitrogen-rich">
                 <p class="eyebrow">Chemical abundance</p>
                 <h3>Nitrogen-rich galaxies</h3>
                 <p>
@@ -283,7 +269,7 @@
                 >
               </article>
 
-              <article class="related-card">
+              <article class="related-card" id="star-clusters">
                 <p class="eyebrow">Globular clusters</p>
                 <h3>Multi-population chemical features</h3>
                 <p>

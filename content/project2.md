@@ -10,7 +10,11 @@ https://www.thesan-project.com/thesan-zoom/index.html
 
 
 
-**Project 1: Thesan-Zoom projects **
+The first stars lit up young galaxies and helped reionize the gas between them. Some of the earliest galaxies seen by JWST are remarkably bright. Did they form stars more efficiently, or are we catching them during brief bursts of star formation?
+
+I use THESAN-ZOOM simulations to follow gas from galaxies into the dense molecular clouds where stars form. I also study how bursts of star formation and feedback change the clumps we see at different wavelengths.
+
+**THESAN-ZOOM**
 
 Thesan-Zoom (https://www.thesan-project.com/thesan-zoom/index.html)
 
@@ -20,9 +24,11 @@ Published visual: `assets/videos/thesan-zoom-80s.mp4` (80-second excerpt; copyri
 
 **1. Multi-scale investigation of SFE at high-redshift galaxies: universal star formation revealed in Thesan-Zoom**
 
-Cover: `assets/images/research/sfe.webp`
+Cover: `assets/images/research/sfe.webp` with black background and original map colours.
 
 https://scixplorer.org/abs/2025MNRAS.544.2675W/abstract
+
+[The THESAN-ZOOM project: star formation efficiencies in high-redshift galaxies](https://scixplorer.org/abs/2026MNRAS.545f2119S/abstract)
 
 Ever since JWST revealed an excess of massive galaxies at high redshift, both theoretical and observational studies have increasingly argued for an elevated baryon conversion efficiency in the early universe. However, understanding star formation in galaxies is inherently complex, as it emerges from the interplay of multiple physical scales and processes. Therefore, it is essential to examine which scales and mechanisms are responsible for the apparent increase in global star formation efficiency (SFE).
 

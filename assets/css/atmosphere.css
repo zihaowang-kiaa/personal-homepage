@@ -11,8 +11,6 @@ html { scroll-behavior: auto; }
   white-space: nowrap;
 }
 .proximity-figure video { width: 100%; display: block; aspect-ratio: 16 / 9; object-fit: contain; background: #08090a; }
-.research-galaxies .hero-ticker { grid-template-columns: 1fr; }
-.research-galaxies .route-grid { grid-template-columns: 1fr; max-width: 780px; }
 .nav-links [aria-current="page"] { color: var(--phosphor); }
 .nav-project-options small { display: none; }
 .nav-project-options a { grid-template-columns: 1fr; }

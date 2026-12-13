@@ -33,15 +33,15 @@
     />
     <link rel="icon" href="data:," />
     <link rel="stylesheet" href="../assets/css/site.css?v=20261203-composed" />
-    <link rel="stylesheet" href="../assets/css/research.css?v=20261203-composed" />
+    <link rel="stylesheet" href="../assets/css/research.css?v=20261213-fields" />
     <link rel="stylesheet" href="../assets/css/atmosphere.css?v=20261203-composed" />
-    <link rel="stylesheet" href="../assets/css/editorial.css?v=20261203-palettes" />
+    <link rel="stylesheet" href="../assets/css/editorial.css?v=20261213-authors" />
     <link rel="stylesheet" href="../assets/css/palette.css?v=20261203-palettes" />
   </head>
   <body class="research-page research-ai">
     <a class="skip-link" href="#main">Skip to content</a>
 
-    <a class="back-link" href="../index.html#projects">Back to projects</a>
+    <a class="back-link" href="../index.html#projects">Back to research</a>
 
     <details class="project-menu">
       <summary>Research Projects</summary>
@@ -72,15 +72,17 @@
             <p class="kicker">Project 03 / Survey-scale inference</p>
             <h1>Artificial Intelligence <span class="title-phrase">for Astronomy</span></h1>
             <p class="subtitle">
-              This project uses JWST-calibrated machine learning to classify
-              galaxies, estimate physical parameters, and develop methods for
-              large-area surveys.
+              JWST deep fields reveal the light of faint galaxies across many
+              wavelengths, but cover only a small patch of sky. Wide surveys
+              reach far more galaxies, often with fewer filters. How much can we
+              learn about each galaxy from those few measurements?
             </p>
-            <div class="hero-actions" aria-label="Project shortcuts">
-              <a class="text-link" href="#works">Works</a>
-              <a class="text-link" href="#shape-publications">Publications</a>
-              <a class="text-link" href="#shape-data">Data products</a>
-            </div>
+            <p class="subtitle">
+              I use machine learning to group galaxies by the shape of their
+              spectra. In the SHAPE projects, we use these groups to estimate
+              redshifts, stellar masses and star formation rates in surveys with
+              different filters, including those planned for CSST.
+            </p>
           </div>
 
           <div class="data-map" aria-label="SHAPE methodology visual">
@@ -101,8 +103,8 @@
       <section id="works">
         <div class="section-inner">
           <div class="section-head">
-            <p>Works</p>
-            <h2>Machine-learning methods for astronomy.</h2>
+            <p>SHAPE</p>
+            <h2>Galaxy properties from deep and wide surveys</h2>
           </div>
 
           <div class="work-grid">
@@ -114,7 +116,7 @@
                 />
               </figure>
               <div class="work-body">
-                <p class="work-type">Published / JWST-calibrated estimator</p>
+                <p class="work-type">SHAPE I / JWST-calibrated estimator</p>
                 <h3>
                   Efficient galaxy parameter estimation leveraging JWST
                   observations
@@ -169,6 +171,61 @@
                     >Data page</a
                   >
                 </div>
+              </div>
+            </article>
+
+            <article class="work-card" id="shape-ii">
+              <figure class="work-cover">
+                <a
+                  class="figure-zoom"
+                  href="../assets/images/research/shape-ii-figure-1.png"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Open SHAPE II Figure 1 at full resolution"
+                >
+                  <img
+                    src="../assets/images/research/shape-ii-figure-1.png"
+                    width="2660"
+                    height="1320"
+                    loading="lazy"
+                    alt="SHAPE II Figure 1. A scale-free map groups galaxies to build a library of spectra. Matching the library to the target filters yields redshift, stellar mass and star formation rate."
+                  />
+                </a>
+              </figure>
+              <div class="work-body">
+                <p class="work-type">SHAPE II / Cross-survey estimation</p>
+                <h3>
+                  Bridging JWST deep fields and wide-area surveys: A scale-free
+                  SOM for galaxy parameter estimation across heterogeneous surveys
+                </h3>
+                <p class="authors">
+                  Author list: Qikai Liu, Tao Wang, Ke Xu, Hanwen Sun,
+                  <strong>Zihao Wang</strong>, Qi Hao
+                </p>
+                <p>
+                  Two galaxies can have similar spectra even if one appears much
+                  fainter or lacks measurements in some bands. SHAPE II compares
+                  the shape of their spectra using the available fluxes and
+                  uncertainties, allowing galaxies with missing bands to stay
+                  in the sample.
+                </p>
+                <ul>
+                  <li>
+                    A scale-free self-organizing map groups 186,352 galaxies
+                    from the JWST PRIMER fields. We combine the measurements in
+                    each cell to build a library of spectral energy distributions.
+                  </li>
+                  <li>
+                    We predict how the library would look through a new survey’s
+                    filters and match those predictions to the observed fluxes.
+                  </li>
+                  <li>
+                    We test the method on nine COSMOS2025 bands that approximate
+                    the combined coverage of CSST and Euclid, comparing our
+                    estimates with those from all 37 bands.
+                  </li>
+                </ul>
+                <span class="source-link">Paper coming soon</span>
               </div>
             </article>
           </div>
