@@ -375,30 +375,9 @@ html {
   cursor: zoom-in;
 }
 .research-page .work-papers {
-  display: grid;
-  gap: 8px;
-}
-.research-page .work-papers a {
-  justify-content: space-between;
-}
-/* Only reverse the paper and ink. Keep the three simulation maps in
-   their original colours at their measured positions on the 1600 × 900 slide. */
-.sfe-diagram {
-  position: relative;
-  background: black;
-}
-.sfe-diagram img:first-child {
-  filter: invert(1) hue-rotate(180deg);
-}
-.sfe-diagram img + img {
-  position: absolute;
-  inset: 0;
-  --maps:
-    radial-gradient(ellipse 10.2% 18.1% at 11.25% 20.4%, black 99%, transparent 100%),
-    radial-gradient(ellipse 10.2% 18.1% at 24% 58.4%, black 99%, transparent 100%),
-    radial-gradient(ellipse 10% 17.8% at 45.9% 80.2%, black 99%, transparent 100%);
-  -webkit-mask-image: var(--maps);
-  mask-image: var(--maps);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 28px;
 }
 .research-page .work-body {
   min-width: 0;

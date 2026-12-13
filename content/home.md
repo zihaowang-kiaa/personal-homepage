@@ -33,7 +33,7 @@ My research follows stars, galaxies, and supermassive black holes through the fi
 
 ## Research
 
-Each falling paper tear represents one paper, with its own short label and bibliographic card. Keep the three research fields below the [eye collage](../docs/media/research-eye.md) as independent links to their project pages.
+Each unlabelled black paper tear represents one project paper. Selecting a tear shows its cover, bibliographic details and two findings beside the portrait. Keep the three research fields below the [eye collage](../docs/media/research-eye.md) as independent links to their project pages.
 
 ### Black holes & AGNs
 

@@ -26,9 +26,9 @@ Published visual: `assets/videos/thesan-zoom-80s.mp4` (80-second excerpt; copyri
 
 Cover: `assets/images/research/sfe.webp` with black background and original map colours.
 
-https://scixplorer.org/abs/2025MNRAS.544.2675W/abstract
+[read paper I (galaxy to cloud)](https://scixplorer.org/abs/2025MNRAS.544.2675W/abstract)
 
-[The THESAN-ZOOM project: star formation efficiencies in high-redshift galaxies](https://scixplorer.org/abs/2026MNRAS.545f2119S/abstract)
+[read paper II (halo to galaxy)](https://scixplorer.org/abs/2026MNRAS.545f2119S/abstract)
 
 Ever since JWST revealed an excess of massive galaxies at high redshift, both theoretical and observational studies have increasingly argued for an elevated baryon conversion efficiency in the early universe. However, understanding star formation in galaxies is inherently complex, as it emerges from the interplay of multiple physical scales and processes. Therefore, it is essential to examine which scales and mechanisms are responsible for the apparent increase in global star formation efficiency (SFE).
 

@@ -73,9 +73,9 @@
     <link rel="stylesheet" href="assets/css/site.css?v=20261203-composed" />
     <link rel="stylesheet" href="assets/css/home.css?v=20261204-media" />
     <link rel="stylesheet" href="assets/css/atmosphere.css?v=20261203-composed" />
-    <link rel="stylesheet" href="assets/css/editorial.css?v=20261203-palettes" />
+    <link rel="stylesheet" href="assets/css/editorial.css?v=20261213-scales" />
     <link rel="stylesheet" href="assets/css/palette.css?v=20261203-palettes" />
-    <link rel="stylesheet" href="assets/css/research-index.css?v=20261213-papers" />
+    <link rel="stylesheet" href="assets/css/research-index.css?v=20261213-black-tears" />
   </head>
   <body class="home-page">
     <a class="skip-link" href="#about-me">Skip to content</a>
@@ -351,183 +351,199 @@
             <a class="section-more" href="pages/publications.html">Publications</a>
           </div>
 
-          <div class="paper-stage" role="group" aria-label="Research papers" hidden>
-            <div class="eye-fragment">
-              <img
-                src="assets/images/collage/research-eye.webp"
-                width="1254"
-                height="1254"
-                loading="lazy"
-                alt="A torn photograph of a woman looking up, shedding paper tears."
-              />
-            </div>
-            <div class="paper-stream">
-              <div class="paper-item">
-                <button class="paper-tear" type="button" aria-haspopup="dialog" aria-label="Open paper card for Little Red Dots">
-                  <span class="paper-scrap">
-                    <img src="assets/images/research/bh-star-evolution-continuous-envelope-poster-v8.webp" alt="" loading="lazy" />
-                  </span>
-                  <span class="paper-tag">Little Red Dots</span>
-                </button>
-                <dialog class="paper-card" aria-labelledby="paper-1">
-                  <form method="dialog"><button aria-label="Close paper card" autofocus>×</button></form>
-                  <p class="paper-byline">Zihao Wang &amp; Kohei Inayoshi</p>
-                  <h3 id="paper-1">How Little Red Dots Turn Blue: Evolution of Kelvin-Helmholtz Contracting Black Hole Envelopes and Observational Diagnostics</h3>
-                  <p class="paper-venue">arXiv e-prints, October 2026</p>
-                  <div class="paper-links">
-                    <a href="https://arxiv.org/abs/2610.20709" target="_blank" rel="noopener noreferrer">Read the paper ↗</a>
-                    <a href="pages/high-redshift-black-holes-agns.html#red-to-blue">View project →</a>
-                  </div>
-                </dialog>
+          <div class="paper-exhibit" hidden>
+            <div class="paper-stage" role="group" aria-label="Research papers" aria-describedby="tear-note">
+              <div class="eye-fragment">
+                <img
+                  src="assets/images/collage/research-eye.webp"
+                  width="1254"
+                  height="1254"
+                  loading="lazy"
+                  alt="A torn photograph of a woman looking up, shedding paper tears."
+                />
               </div>
-              <div class="paper-item">
-                <button class="paper-tear" type="button" aria-haspopup="dialog" aria-label="Open paper card for Clumpiness">
-                  <span class="paper-scrap">
-                    <img src="assets/images/research/research-thesan-poster.webp" alt="" loading="lazy" />
-                  </span>
-                  <span class="paper-tag">Clumpiness</span>
+              <div class="paper-stream">
+                <button class="paper-tear" type="button" aria-label="Show Little Red Dots" aria-controls="project-1" aria-pressed="true">
+                  <span class="paper-scrap" aria-hidden="true"></span>
                 </button>
-                <dialog class="paper-card" aria-labelledby="paper-2">
-                  <form method="dialog"><button aria-label="Close paper card" autofocus>×</button></form>
-                  <p class="paper-byline">Zihao Wang et al.</p>
-                  <h3 id="paper-2">The THESAN-ZOOM project: clumpiness of high-redshift galaxies and its connection to bursty star formation</h3>
-                  <p class="paper-venue">arXiv e-prints, August 2026</p>
-                  <div class="paper-links">
-                    <a href="https://arxiv.org/abs/2608.19308" target="_blank" rel="noopener noreferrer">Read the paper ↗</a>
-                    <a href="pages/high-redshift-galaxies-star-formation.html#clumpiness">View project →</a>
-                  </div>
-                </dialog>
+                <button class="paper-tear" type="button" aria-label="Show Clumpiness" aria-controls="project-2" aria-pressed="false">
+                  <span class="paper-scrap" aria-hidden="true"></span>
+                </button>
+                <button class="paper-tear" type="button" aria-label="Show SHAPE II" aria-controls="project-3" aria-pressed="false">
+                  <span class="paper-scrap" aria-hidden="true"></span>
+                </button>
+                <button class="paper-tear" type="button" aria-label="Show Assembly bias" aria-controls="project-4" aria-pressed="false">
+                  <span class="paper-scrap" aria-hidden="true"></span>
+                </button>
+                <button class="paper-tear" type="button" aria-label="Show Molecular clouds" aria-controls="project-5" aria-pressed="false">
+                  <span class="paper-scrap" aria-hidden="true"></span>
+                </button>
+                <button class="paper-tear" type="button" aria-label="Show SHAPE I" aria-controls="project-6" aria-pressed="false">
+                  <span class="paper-scrap" aria-hidden="true"></span>
+                </button>
+                <button class="paper-tear" type="button" aria-label="Show Star clusters" aria-controls="project-7" aria-pressed="false">
+                  <span class="paper-scrap" aria-hidden="true"></span>
+                </button>
+                <button class="paper-tear" type="button" aria-label="Show Early galaxies" aria-controls="project-8" aria-pressed="false">
+                  <span class="paper-scrap" aria-hidden="true"></span>
+                </button>
+                <button class="paper-tear" type="button" aria-label="Show Nitrogen" aria-controls="project-9" aria-pressed="false">
+                  <span class="paper-scrap" aria-hidden="true"></span>
+                </button>
               </div>
-              <div class="paper-item">
-                <button class="paper-tear" type="button" aria-haspopup="dialog" aria-label="Open paper card for SHAPE II">
-                  <span class="paper-scrap">
-                    <img src="assets/images/research/shape-ii-figure-1.png" alt="" loading="lazy" />
-                  </span>
-                  <span class="paper-tag">SHAPE II</span>
-                </button>
-                <dialog class="paper-card" aria-labelledby="paper-3">
-                  <form method="dialog"><button aria-label="Close paper card" autofocus>×</button></form>
-                  <p class="paper-byline">Qikai Liu et al.</p>
-                  <h3 id="paper-3">Bridging JWST deep fields and wide-area surveys: A scale-free SOM for galaxy parameter estimation across heterogeneous surveys</h3>
-                  <p class="paper-venue">Paper coming soon</p>
-                  <div class="paper-links">
-                    <a href="pages/artificial-intelligence-astronomy.html#shape-ii">View project →</a>
-                  </div>
-                </dialog>
-              </div>
-              <div class="paper-item">
-                <button class="paper-tear" type="button" aria-haspopup="dialog" aria-label="Open paper card for Assembly bias">
-                  <span class="paper-scrap">
-                    <img src="assets/images/research/bias-cover.webp" alt="" loading="lazy" />
-                  </span>
-                  <span class="paper-tag">Assembly bias</span>
-                </button>
-                <dialog class="paper-card" aria-labelledby="paper-4">
-                  <form method="dialog"><button aria-label="Close paper card" autofocus>×</button></form>
-                  <p class="paper-byline">Zihao Wang et al.</p>
-                  <h3 id="paper-4">Halo assembly bias in the early Universe: a clustering probe of the origin of the Little Red Dots</h3>
-                  <p class="paper-venue">Monthly Notices of the Royal Astronomical Society</p>
-                  <div class="paper-links">
-                    <a href="https://scixplorer.org/abs/2026arXiv260315736W/abstract" target="_blank" rel="noopener noreferrer">Read the paper ↗</a>
-                    <a href="pages/high-redshift-black-holes-agns.html#assembly-bias">View project →</a>
-                  </div>
-                </dialog>
-              </div>
-              <div class="paper-item">
-                <button class="paper-tear" type="button" aria-haspopup="dialog" aria-label="Open paper card for Molecular clouds">
-                  <span class="paper-scrap">
-                    <img src="assets/images/research/sfe.webp" alt="" loading="lazy" />
-                  </span>
-                  <span class="paper-tag">Molecular clouds</span>
-                </button>
-                <dialog class="paper-card" aria-labelledby="paper-5">
-                  <form method="dialog"><button aria-label="Close paper card" autofocus>×</button></form>
-                  <p class="paper-byline">Zihao Wang et al.</p>
-                  <h3 id="paper-5">The THESAN-ZOOM project: star formation efficiency from giant molecular clouds to galactic scale in high-redshift starbursts</h3>
-                  <p class="paper-venue">Monthly Notices of the Royal Astronomical Society, December 2025</p>
-                  <div class="paper-links">
-                    <a href="https://scixplorer.org/abs/2025MNRAS.544.2675W/abstract" target="_blank" rel="noopener noreferrer">Read the paper ↗</a>
-                    <a href="pages/high-redshift-galaxies-star-formation.html#star-formation-efficiency">View project →</a>
-                  </div>
-                </dialog>
-              </div>
-              <div class="paper-item">
-                <button class="paper-tear" type="button" aria-haspopup="dialog" aria-label="Open paper card for SHAPE I">
-                  <span class="paper-scrap">
-                    <img src="assets/images/research/research-survey-poster.webp" alt="" loading="lazy" />
-                  </span>
-                  <span class="paper-tag">SHAPE I</span>
-                </button>
-                <dialog class="paper-card" aria-labelledby="paper-6">
-                  <form method="dialog"><button aria-label="Close paper card" autofocus>×</button></form>
-                  <p class="paper-byline">Zihao Wang et al.</p>
-                  <h3 id="paper-6">SHAPE: I. A SOM-SED hybrid approach for efficient galaxy parameter estimation leveraging JWST</h3>
-                  <p class="paper-venue">Astronomy &amp; Astrophysics, February 2026</p>
-                  <div class="paper-links">
-                    <a href="https://scixplorer.org/abs/2026A%26A...706A.277W/abstract" target="_blank" rel="noopener noreferrer">Read the paper ↗</a>
-                    <a href="pages/artificial-intelligence-astronomy.html#shape">View project →</a>
-                  </div>
-                </dialog>
-              </div>
-              <div class="paper-item">
-                <button class="paper-tear" type="button" aria-haspopup="dialog" aria-label="Open paper card for Star clusters">
-                  <span class="paper-scrap">
-                    <img src="assets/images/research/thesan-zoom-still.webp" alt="" loading="lazy" />
-                  </span>
-                  <span class="paper-tag">Star clusters</span>
-                </button>
-                <dialog class="paper-card" aria-labelledby="paper-7">
-                  <form method="dialog"><button aria-label="Close paper card" autofocus>×</button></form>
-                  <p class="paper-byline">William McClymont et al.</p>
-                  <h3 id="paper-7">Globular cluster abundance patterns inherited from giant molecular clouds</h3>
-                  <p class="paper-venue">arXiv e-prints, July 2026</p>
-                  <div class="paper-links">
-                    <a href="https://arxiv.org/abs/2607.05509" target="_blank" rel="noopener noreferrer">Read the paper ↗</a>
-                    <a href="pages/high-redshift-galaxies-star-formation.html#star-clusters">View project →</a>
-                  </div>
-                </dialog>
-              </div>
-              <div class="paper-item">
-                <button class="paper-tear" type="button" aria-haspopup="dialog" aria-label="Open paper card for Early galaxies">
-                  <span class="paper-scrap">
-                    <img src="assets/images/research/sfe.webp" alt="" loading="lazy" />
-                  </span>
-                  <span class="paper-tag">Early galaxies</span>
-                </button>
-                <dialog class="paper-card" aria-labelledby="paper-8">
-                  <form method="dialog"><button aria-label="Close paper card" autofocus>×</button></form>
-                  <p class="paper-byline"><a href="https://shenxuejian.com/" target="_blank" rel="noopener noreferrer">Xuejian Shen</a> et al.</p>
-                  <h3 id="paper-8">The THESAN-ZOOM project: star formation efficiencies in high-redshift galaxies</h3>
-                  <p class="paper-venue">Monthly Notices of the Royal Astronomical Society, February 2026</p>
-                  <div class="paper-links">
-                    <a href="https://scixplorer.org/abs/2026MNRAS.545f2119S/abstract" target="_blank" rel="noopener noreferrer">Read the paper ↗</a>
-                    <a href="pages/high-redshift-galaxies-star-formation.html#star-formation-efficiency">View project →</a>
-                  </div>
-                </dialog>
-              </div>
-              <div class="paper-item">
-                <button class="paper-tear" type="button" aria-haspopup="dialog" aria-label="Open paper card for Nitrogen">
-                  <span class="paper-scrap">
-                    <img src="assets/images/research/clumps.webp" alt="" loading="lazy" />
-                  </span>
-                  <span class="paper-tag">Nitrogen</span>
-                </button>
-                <dialog class="paper-card" aria-labelledby="paper-9">
-                  <form method="dialog"><button aria-label="Close paper card" autofocus>×</button></form>
-                  <p class="paper-byline">William McClymont et al.</p>
-                  <h3 id="paper-9">The THESAN-ZOOM project: mystery N/O more - uncovering the origin of peculiar chemical abundances and a not-so-fundamental metallicity relation at 3 &lt; z &lt; 12</h3>
-                  <p class="paper-venue">Monthly Notices of the Royal Astronomical Society, May 2026</p>
-                  <div class="paper-links">
-                    <a href="https://scixplorer.org/abs/2026MNRAS.548ag016M/abstract" target="_blank" rel="noopener noreferrer">Read the paper ↗</a>
-                    <a href="pages/high-redshift-galaxies-star-formation.html#nitrogen-rich">View project →</a>
-                  </div>
-                </dialog>
+              <div class="paper-controls">
+                <p id="tear-note">Each tear represents one project.</p>
+                <button type="button" class="paper-back" aria-label="Previous paper">←</button>
+                <button type="button" class="paper-play" aria-label="Pause falling papers">Ⅱ</button>
+                <button type="button" class="paper-forward" aria-label="Next paper">→</button>
               </div>
             </div>
-            <div class="paper-controls">
-              <button type="button" class="paper-back" aria-label="Previous paper">←</button>
-              <button type="button" class="paper-play" aria-label="Pause falling papers">Ⅱ</button>
-              <button type="button" class="paper-forward" aria-label="Next paper">→</button>
+
+            <div class="paper-reader" aria-live="polite" aria-atomic="true">
+              <article class="paper-card" id="project-1" aria-labelledby="paper-1">
+                <div class="paper-cover">
+                  <img src="assets/images/research/bh-star-evolution-continuous-envelope-poster-v8.webp" alt="Illustration of a black hole surrounded by a dense gas envelope." loading="lazy" />
+                </div>
+                <p class="paper-byline">Zihao Wang &amp; Kohei Inayoshi</p>
+                <h3 id="paper-1">How Little Red Dots Turn Blue: Evolution of Kelvin-Helmholtz Contracting Black Hole Envelopes and Observational Diagnostics</h3>
+                <p class="paper-venue">arXiv e-prints, October 2026</p>
+                <ul>
+                  <li>As a black hole’s gaseous envelope contracts, more of the hot accretion disk comes into view.</li>
+                  <li>The model predicts a shift from red to blue over 5–50 million years.</li>
+                </ul>
+                <div class="paper-links">
+                  <a href="https://arxiv.org/abs/2610.20709" target="_blank" rel="noopener noreferrer">Read the paper ↗</a>
+                  <a href="pages/high-redshift-black-holes-agns.html#red-to-blue">View project →</a>
+                </div>
+              </article>
+              <article class="paper-card" id="project-2" aria-labelledby="paper-2" hidden>
+                <div class="paper-cover">
+                  <img src="assets/images/research/clumps.webp" alt="Young stars traced by patches of bright light in a distant galaxy." loading="lazy" />
+                </div>
+                <p class="paper-byline">Zihao Wang et al.</p>
+                <h3 id="paper-2">The THESAN-ZOOM project: clumpiness of high-redshift galaxies and its connection to bursty star formation</h3>
+                <p class="paper-venue">arXiv e-prints, August 2026</p>
+                <ul>
+                  <li>In THESAN-ZOOM, a galaxy can look clumpy even when its stellar mass is smoothly distributed.</li>
+                  <li>Light from young stars reveals the strongest clumps on scales of 100–1,000 parsecs.</li>
+                </ul>
+                <div class="paper-links">
+                  <a href="https://arxiv.org/abs/2608.19308" target="_blank" rel="noopener noreferrer">Read the paper ↗</a>
+                  <a href="pages/high-redshift-galaxies-star-formation.html#clumpiness">View project →</a>
+                </div>
+              </article>
+              <article class="paper-card" id="project-3" aria-labelledby="paper-3" hidden>
+                <div class="paper-cover">
+                  <img src="assets/images/research/shape-ii-figure-1.png" alt="SHAPE II builds a library of galaxy spectra and matches it to the filters of another survey." loading="lazy" />
+                </div>
+                <p class="paper-byline">Qikai Liu et al.</p>
+                <h3 id="paper-3">Bridging JWST deep fields and wide-area surveys: A scale-free SOM for galaxy parameter estimation across heterogeneous surveys</h3>
+                <p class="paper-venue">Paper coming soon</p>
+                <ul>
+                  <li>A self-organizing map groups 186,352 galaxies by spectral shape, even when measurements are missing in some bands.</li>
+                  <li>We test the method with nine filters that approximate the combined coverage of CSST and Euclid.</li>
+                </ul>
+                <div class="paper-links">
+                  <a href="pages/artificial-intelligence-astronomy.html#shape-ii">View project →</a>
+                </div>
+              </article>
+              <article class="paper-card" id="project-4" aria-labelledby="paper-4" hidden>
+                <div class="paper-cover">
+                  <img src="assets/images/research/bias-cover.webp" alt="Little Red Dots and the surrounding galaxy distribution." loading="lazy" />
+                </div>
+                <p class="paper-byline">Zihao Wang et al.</p>
+                <h3 id="paper-4">Halo assembly bias in the early Universe: a clustering probe of the origin of the Little Red Dots</h3>
+                <p class="paper-venue">Monthly Notices of the Royal Astronomical Society</p>
+                <ul>
+                  <li>We use halo clustering to test how the black hole seeds in Little Red Dots might have formed.</li>
+                  <li>Of the scenarios we tested, direct collapse predicts the strongest clustering on large scales.</li>
+                </ul>
+                <div class="paper-links">
+                  <a href="https://scixplorer.org/abs/2026arXiv260315736W/abstract" target="_blank" rel="noopener noreferrer">Read the paper ↗</a>
+                  <a href="pages/high-redshift-black-holes-agns.html#assembly-bias">View project →</a>
+                </div>
+              </article>
+              <article class="paper-card" id="project-5" aria-labelledby="paper-5" hidden>
+                <div class="paper-cover sfe-diagram">
+                  <img src="assets/images/research/sfe.webp" alt="Star formation from the scale of a dark matter halo to a molecular cloud." loading="lazy" />
+                  <img src="assets/images/research/sfe.webp" alt="" loading="lazy" />
+                </div>
+                <p class="paper-byline">Zihao Wang et al.</p>
+                <h3 id="paper-5">The THESAN-ZOOM project: star formation efficiency from giant molecular clouds to galactic scale in high-redshift starbursts</h3>
+                <p class="paper-venue">Monthly Notices of the Royal Astronomical Society, December 2025</p>
+                <ul>
+                  <li>Individual molecular clouds form stars with similar efficiencies across redshifts and halo masses.</li>
+                  <li>On galaxy scales, the fraction of gas in these clouds largely determines the star formation rate per unit area.</li>
+                </ul>
+                <div class="paper-links">
+                  <a href="https://scixplorer.org/abs/2025MNRAS.544.2675W/abstract" target="_blank" rel="noopener noreferrer">Read the paper ↗</a>
+                  <a href="pages/high-redshift-galaxies-star-formation.html#star-formation-efficiency">View project →</a>
+                </div>
+              </article>
+              <article class="paper-card" id="project-6" aria-labelledby="paper-6" hidden>
+                <div class="paper-cover">
+                  <img src="assets/images/research/shape1.webp" alt="SHAPE I maps galaxy colours to a library of spectral energy distributions." loading="lazy" />
+                </div>
+                <p class="paper-byline">Zihao Wang et al.</p>
+                <h3 id="paper-6">SHAPE: I. A SOM-SED hybrid approach for efficient galaxy parameter estimation leveraging JWST</h3>
+                <p class="paper-venue">Astronomy &amp; Astrophysics, February 2026</p>
+                <ul>
+                  <li>We combine JWST measurements of galaxies with similar colours to build a library of spectra.</li>
+                  <li>With the same filters, SHAPE estimates star formation rates more accurately than conventional spectral fitting.</li>
+                </ul>
+                <div class="paper-links">
+                  <a href="https://scixplorer.org/abs/2026A%26A...706A.277W/abstract" target="_blank" rel="noopener noreferrer">Read the paper ↗</a>
+                  <a href="pages/artificial-intelligence-astronomy.html#shape">View project →</a>
+                </div>
+              </article>
+              <article class="paper-card" id="project-7" aria-labelledby="paper-7" hidden>
+                <div class="paper-cover">
+                  <img src="assets/images/research/thesan-zoom-still.webp" alt="A star-forming region in a THESAN-ZOOM simulation." loading="lazy" />
+                </div>
+                <p class="paper-byline">William McClymont et al.</p>
+                <h3 id="paper-7">Globular cluster abundance patterns inherited from giant molecular clouds</h3>
+                <p class="paper-venue">arXiv e-prints, July 2026</p>
+                <ul>
+                  <li>Some simulated molecular clouds show opposite trends in nitrogen and oxygen abundance while iron stays nearly constant.</li>
+                  <li>Globular clusters may inherit these chemical patterns from the gas in which their stars form.</li>
+                </ul>
+                <div class="paper-links">
+                  <a href="https://arxiv.org/abs/2607.05509" target="_blank" rel="noopener noreferrer">Read the paper ↗</a>
+                  <a href="pages/high-redshift-galaxies-star-formation.html#star-clusters">View project →</a>
+                </div>
+              </article>
+              <article class="paper-card" id="project-8" aria-labelledby="paper-8" hidden>
+                <div class="paper-cover">
+                  <img src="assets/images/research/research-thesan-poster.webp" alt="Gas structure in a simulated galaxy at redshift 16." loading="lazy" />
+                </div>
+                <p class="paper-byline">Xuejian Shen et al.</p>
+                <h3 id="paper-8">The THESAN-ZOOM project: star formation efficiencies in high-redshift galaxies</h3>
+                <p class="paper-venue">Monthly Notices of the Royal Astronomical Society, February 2026</p>
+                <ul>
+                  <li>We trace how efficiently early galaxies turn incoming gas into stars across a range of halo masses.</li>
+                  <li>Below about 10¹¹ solar masses, simulated haloes convert gas into stars two to three times as efficiently as many empirical models assume.</li>
+                </ul>
+                <div class="paper-links">
+                  <a href="https://scixplorer.org/abs/2026MNRAS.545f2119S/abstract" target="_blank" rel="noopener noreferrer">Read the paper ↗</a>
+                  <a href="pages/high-redshift-galaxies-star-formation.html#star-formation-efficiency">View project →</a>
+                </div>
+              </article>
+              <article class="paper-card" id="project-9" aria-labelledby="paper-9" hidden>
+                <div class="paper-cover">
+                  <img src="assets/images/research/thesan-zoom-still.webp" alt="Gas surrounding a young galaxy in THESAN-ZOOM." loading="lazy" />
+                </div>
+                <p class="paper-byline">William McClymont et al.</p>
+                <h3 id="paper-9">The THESAN-ZOOM project: mystery N/O more - uncovering the origin of peculiar chemical abundances and a not-so-fundamental metallicity relation at 3 &lt; z &lt; 12</h3>
+                <p class="paper-venue">Monthly Notices of the Royal Astronomical Society, May 2026</p>
+                <ul>
+                  <li>After a burst of star formation, winds expel gas and ageing stars enrich the remaining gas with nitrogen.</li>
+                  <li>The nitrogen-to-oxygen ratio can change by a factor of ten in under 100 million years.</li>
+                </ul>
+                <div class="paper-links">
+                  <a href="https://scixplorer.org/abs/2026MNRAS.548ag016M/abstract" target="_blank" rel="noopener noreferrer">Read the paper ↗</a>
+                  <a href="pages/high-redshift-galaxies-star-formation.html#nitrogen-rich">View project →</a>
+                </div>
+              </article>
             </div>
           </div>
 
@@ -730,7 +746,7 @@
     </footer>
 
     <script src="assets/js/site.js?v=20261203-composed" defer></script>
-    <script src="assets/js/paper-stream.js?v=20261213-papers" defer></script>
+    <script src="assets/js/paper-stream.js?v=20261213-black-tears" defer></script>
     <script src="assets/js/home.js?v=20261203-composed" defer></script>
 
     <script type="text/javascript" id="c_n_script" src="assets/js/background-lines.js?v=20261203-composed" color="143,163,205" opacity="0.13" count="65" zindex="-1"></script>

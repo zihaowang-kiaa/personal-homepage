@@ -1,6 +1,7 @@
 (() => {
   const stage = document.querySelector('.paper-stage');
-  if (!stage || !window.HTMLDialogElement) return;
+  if (!stage) return;
+  const exhibit = stage.closest('.paper-exhibit');
   const stream = stage.querySelector('.paper-stream');
   const drops = [...stream.querySelectorAll('.paper-tear')];
   const play = stage.querySelector('.paper-play');
@@ -11,7 +12,7 @@
   let paused = reduced.matches;
   let over = false;
   let keyboard = false;
-  let open = false;
+  let selected = 0;
   let visible = false;
   let frame, previous, width, height;
 
@@ -24,12 +25,12 @@
       if (drop.hidden !== (t >= 1)) drop.hidden = t >= 1;
       if (drop.hidden) return;
       const lane = [0, -1, 1][i % 3];
-      const origin = .482 + lane * .112;
-      const x = width * (origin + lane * (.125 * t + .048 * Math.sin(Math.PI * t))
-        + .033 * Math.sin(t * 7 + i) * t);
-      const start = (.345 - lane * .022) * width;
+      const origin = .475 + lane * .104;
+      const x = width * (origin - .14 * t + lane * .036 * Math.sin(Math.PI * t)
+        + .022 * Math.sin(t * 7 + i) * t);
+      const start = (.408 - lane * .02) * width;
       const y = start + (height - start) * (.76 * t + .24 * t * t);
-      const turn = -lane * 9 + 6 * Math.sin(t * 6 + i * 1.4);
+      const turn = 11 - lane * 4 + 5 * Math.sin(t * 6 + i * 1.4);
       const scale = Math.min(1, .26 + t * 6);
       drop.style.transform = 'translate(' + x + 'px,' + y + 'px) translate(-50%,-50%) rotate(' + turn + 'deg) scale(' + scale + ')';
       drop.style.opacity = Math.min(1, t * 16, (1 - t) * 9);
@@ -50,7 +51,7 @@
     previous = undefined;
     play.textContent = paused ? '▶' : 'Ⅱ';
     play.setAttribute('aria-label', paused ? 'Play falling papers' : 'Pause falling papers');
-    if (visible && !document.hidden && !paused && !over && !keyboard && !open) {
+    if (visible && !document.hidden && !paused && !over && !keyboard) {
       frame = requestAnimationFrame(tick);
     }
   }
@@ -59,10 +60,20 @@
     height = stream.clientHeight;
     draw();
   }
+  function selectPaper(index) {
+    if (index === selected) return;
+    const last = drops[selected];
+    const next = drops[index];
+    last.setAttribute('aria-pressed', 'false');
+    document.getElementById(last.getAttribute('aria-controls')).hidden = true;
+    next.setAttribute('aria-pressed', 'true');
+    document.getElementById(next.getAttribute('aria-controls')).hidden = false;
+    selected = index;
+  }
   function step(direction) {
-    paused = true;
-    time = (Math.round(time - .63) + .63 + direction + drops.length) % drops.length;
-    update();
+    selectPaper((selected + direction + drops.length) % drops.length);
+    // Bring the selected tear to the middle of its path.
+    time = (selected + lifetime / 2) % drops.length;
     draw();
   }
   stage.querySelector('.paper-back').addEventListener('click', () => step(-1));
@@ -71,33 +82,21 @@
     paused = !paused;
     update();
   });
-  drops.forEach(drop => {
-    const card = drop.nextElementSibling;
+  drops.forEach((drop, index) => {
     // A falling paper passing beneath a stationary cursor must keep moving.
     drop.addEventListener('pointermove', event => {
       if (!over && event.pointerType === 'mouse') { over = true; update(); }
     });
     drop.addEventListener('pointerleave', () => { over = false; update(); });
-    drop.addEventListener('focus', () => { keyboard = true; update(); });
+    drop.addEventListener('focus', () => { keyboard = drop.matches(':focus-visible'); update(); });
     drop.addEventListener('blur', () => { keyboard = false; update(); });
     drop.addEventListener('pointerdown', () => { over = true; update(); });
     drop.addEventListener('pointercancel', () => { over = false; update(); });
     drop.addEventListener('click', () => {
-      open = true;
-      update();
-      card.showModal();
-    });
-    card.addEventListener('close', () => {
-      open = false;
+      selectPaper(index);
       if (!drop.matches(':focus-visible')) drop.blur();
       over = false;
       update();
-    });
-    card.addEventListener('click', event => {
-      if (event.target !== card) return;
-      const bounds = card.getBoundingClientRect();
-      if (event.clientX < bounds.left || event.clientX > bounds.right ||
-          event.clientY < bounds.top || event.clientY > bounds.bottom) card.close();
     });
   });
   document.addEventListener('visibilitychange', update);
@@ -109,7 +108,7 @@
     update();
   }).observe(stage);
   new ResizeObserver(resize).observe(stream);
-  stage.hidden = false;
+  exhibit.hidden = false;
   resize();
   update();
 })();
