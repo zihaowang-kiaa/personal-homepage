@@ -50,9 +50,7 @@ Assembly bias provides valuable insight into the formation pathways of galaxies 
 3. Applies the bias model to LRD scenarios: direct-collapse black holes, low-spin compact galaxies, SIDM core-collapse halos, and primordial black holes.
 4. Finds that the DCBH scenario predicts the strongest large-scale bias and enhanced pair fractions, while low-spin/SIDM scenarios are weaker and PBH-like initiation is close to unbiased.
 
-Ref: https://arxiv.org/abs/2603.15736
-
-Status: Accepted by MNRAS (arXiv v2, September 2026).
+Published in [Monthly Notices of the Royal Astronomical Society, 552 (1), stag1712](https://doi.org/10.1093/mnras/stag1712), October 2026. [Preprint](https://arxiv.org/abs/2603.15736).
 
 Keywords: assembly bias; halo conditions; future JWST clustering
 
@@ -98,6 +96,12 @@ We're using the LUMINA simulation to study AGN proximity zones of hydrogen at z 
 
 By connecting proximity-zone measurements to realistic SMBH growth histories and environments, this project will provide a physically motivated framework for interpreting current and future observations, and help establish AGN proximity zones as a powerful probe of both black-hole evolution and the topology of cosmic reionization.
 
+
+### Related paper
+
+[BAQARO II: Reproducing Quasar Proximity Zones at z ≈ 6 with Stochastic Lightcurves](https://arxiv.org/abs/2612.25312), Elia Pizzati et al., December 2026. [Full citation](../pages/publications.html#arxiv-2612.25312).
+
+In BAQARO, a recent increase in quasar brightness can explain a small hydrogen proximity zone even after a long period of activity. The project links this separate study to the LUMINA work through their shared interest in quasar variability.
 
 ## LUMINA media
 

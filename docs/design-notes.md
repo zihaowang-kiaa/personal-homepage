@@ -27,7 +27,7 @@ Keep visible titles and subtitles short, direct, and informative: “Research”
 
 `assets/js/site.js` manages ambient-video motion preferences, visibility-based pausing, and native playback controls; it does not create a floating motion status control. `home.js` owns the interactive room stage, navigation, and old publication bookmarks; `research.js` owns project navigation and external-link behavior; `posts.js` owns section navigation and the photograph viewer. Load shared behavior before page-specific behavior, using deferred scripts.
 
-`assets/js/background-lines.js` is the original MIT-licensed canvas-nest v1.0.1 script, restored from the earliest local `mousemove.js`. Its current script-tag configuration uses 65 points, colour `143,163,205`, opacity `0.13`, and z-index `-1`. The script's original 6000/20000 squared-distance thresholds, outer-ring-only attraction, and thin strokes remain unchanged. Load it synchronously as the final script element, since it reads configuration from the last script tag. The opaque hero scenery naturally covers this background layer. Keep the familiar mouse response and sparse line weight.
+`assets/js/background-lines.js` adapts the MIT-licensed canvas-nest v1.0.1 script from the earliest local `mousemove.js`. It pauses offscreen and in hidden tabs, and renders a still frame when visitors prefer reduced motion. Its current script-tag configuration uses 65 points, colour `143,163,205`, opacity `0.13`, and z-index `-1`. The script's original 6000/20000 squared-distance thresholds, outer-ring-only attraction, and thin strokes remain unchanged. Load it synchronously as the final script element, since it reads configuration from the last script tag. The opaque hero scenery naturally covers this background layer. Keep the familiar mouse response and sparse line weight.
 
 ### Light and motion
 
@@ -39,9 +39,9 @@ The Cosmic dawn section and its passage have been removed entirely. Pages use or
 
 ### Publications and LUMINA
 
-`pages/publications.html` contains all eight original publication entries, using the shared dark palette and Times editorial typography. `index.html#publications` redirects to it. SciXplorer links retain the original library and bibliographic identifiers.
+`pages/publications.html` lists first-author and co-authored papers with stable arXiv-based anchors, using the shared dark palette and Times editorial typography. `index.html#publications` redirects to it. SciXplorer links retain the original library and bibliographic identifiers.
 
-The homepage hero contains no video. Its Research section has three equally sized 16:9 video previews with native controls, muted playback when visible, offscreen pausing, and reduced-motion support. The LUMINA research section uses `assets/videos/lumina-agn-3d-web.mp4`: the complete 90-second, 1920 × 1080, 30 fps web rendition of `/Users/manky/Documents/LUMINA_AGN_3D_4K60.mp4`. The 4K60 original remains unchanged. Keep the complete scientific frame and legend; do not crop or colour-grade it. Video pause/play uses native controls, respects reduced motion, and pauses offscreen.
+The homepage hero contains no video. Its Research section has an interactive paper gallery and three equally sized 16:9 video previews with native controls, muted playback when visible, offscreen pausing, and reduced-motion support. The LUMINA research section uses `assets/videos/lumina-agn-3d-web.mp4`: the complete 90-second, 1920 × 1080, 30 fps web rendition of `/Users/manky/Documents/LUMINA_AGN_3D_4K60.mp4`. The 4K60 original remains unchanged. Keep the complete scientific frame and legend; do not crop or colour-grade it. Video pause/play uses native controls, respects reduced motion, and pauses offscreen.
 
 ## Assets and preservation
 
@@ -57,7 +57,7 @@ The previous cover, now replaced in-page by the LUMINA film, is a separately nam
 
 The `album_previews` mapping pairs each original in `albums/` with its optimized WebP preview in `assets/images/albums/`. Keep the originals and the mapping: previews are for efficient browsing, while original links preserve access to the full photograph. Keep album and photograph order intact. Album order is Sri Lanka, USA, Malaysia & Singapore, Tibet, Qinhuangdao, Haikou, and Experimental.
 
-The CV has two editions: `docs/cv/Zihao_2026_blue.pdf` uses Klein blue (`#002fa7`), and `docs/cv/Zihao_2026_red.pdf` uses the original CV red (`#c41230`). They share content, fonts, and layout. All CV links follow the selected site palette, including the single CV link in Contact. Sources and supporting files live under `docs/cv/source/`. The original red `docs/cv/Zihao_2026.pdf` and root `Zihao_2026.pdf` are matching compatibility copies for existing bookmarks.
+The CV has two editions: `docs/cv/Zihao_2026_blue.pdf` uses Klein blue (`#002fa7`), and `docs/cv/Zihao_2026_red.pdf` uses the original CV red (`#c41230`). They share content, fonts, and layout. All CV links follow the selected site palette, including the single CV link in Contact. Sources and supporting files live under `docs/cv/source/`. The build synchronizes the red edition to `docs/cv/Zihao_2026.pdf` and root `Zihao_2026.pdf` for existing bookmarks.
 
 `archive/` preserves local historical pages, experiments, and source assets. `output/` is for local generated previews and verification artifacts. Preserve these directories locally; do not commit them. Published HTML, CSS, and JavaScript must not depend on either directory.
 

@@ -1,18 +1,20 @@
 \documentclass{resume} % Use the custom resume.cls style
 \usepackage[dvipsnames]{xcolor}
-\usepackage{hyperref}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Zihao Wang - Curriculum Vitae},pdfauthor={Zihao Wang}}
 \DeclareUnicodeCharacter{2500}{---}
 
 \usepackage[left=0.75in,top=0.6in,right=0.75in,bottom=0.1in]{geometry} % Document margins
 \newcommand{\tab}[1]{\hspace{.2667\textwidth}\rlap{#1}}
 \newcommand{\itab}[1]{\hspace{0em}\rlap{#1}}
 \newcommand{\myname}{\textcolor{CVAccent}{\textbf{Z. Wang}}}
-\newcommand{\pubentry}[6]{\noindent[#1] #2, #3, \textit{#4}, #5 \href{https://arxiv.org/abs/#6}{[#6]}\par}
-\name{Zihao(Matthew) Wang} % Your name
+\newcommand{\pubentry}[6]{\noindent[#1] #2, #3, \textit{#4}, #5~\href{https://arxiv.org/abs/#6}{[#6]}\par}
+\newcommand{\journalref}[2]{\href{https://doi.org/#1}{#2}}
+\name{Zihao (Matthew) Wang}
 \address{Homepage: \href{https://zihaowang-kiaa.github.io/personal-homepage/}{\texttt{website}}}
 \address{
-\href{https://github.com/zihaowang-kiaa}{Github} \\
-\href{https://orcid.org/my-orcid?orcid=0009-0007-4590-6550}{Orcid} \\
+\href{https://github.com/zihaowang-kiaa}{GitHub} \\
+\href{https://orcid.org/0009-0007-4590-6550}{ORCID} \\
 \href{https://scixplorer.org/public-libraries/KrWPK55_RIi-0et1K3-kDQ}{SciXplorer}
 }
 
@@ -50,11 +52,11 @@ Contact: (+86) 13309023239
 
 {\bf Nanjing University} \hfill {\em Sept 2021 - June 2025}
 \\ B.S. in Astronomy (Advanced Class)
-\\ \qquad GPA: 4.54/5 (Rank: 1/ 42)\qquad  \hfill
+\\ \qquad GPA: 4.54/5 (Rank: 1/42)\qquad  \hfill
 \\ \qquad Thesis: \textit{Estimation and physical origin of high-redshift galaxy properties in the JWST era}
 \\  Advisor: Prof. Tao Wang \hfill
 
-{\bf Massachusetts Institute of Technology} \hfill {\em June 2024 - Decem 2024}
+{\bf Massachusetts Institute of Technology} \hfill {\em June 2024 - Dec 2024}
 \\ Visiting research student in Physics
 \\  Advisor: Dr. Xuejian Shen \& Prof. Mark Vogelsberger\hfill
 \end{rSection}
@@ -92,20 +94,21 @@ Contact: (+86) 13309023239
 
 
 \begin{rSection}{Publications} \itemsep -2pt
-% {\bf Selected publications.} \textcolor{CarnegieMellonRed}{\textbf{Z. Wang}} indicates my authorship.\par\smallskip
-{\bf Publications (as of October 2026): 5 first-author papers (3 published or accepted) and 3 contributing-author papers (2 published).}
+{\bf As of December 2026, I have 5 first-author papers (3 published) and 4 contributing-author papers (2 published).}
 
 {\bf First-author papers}\par
 \pubentry{1}{\myname, K. Inayoshi}{How Little Red Dots Turn Blue: Evolution of Kelvin-Helmholtz Contracting Black Hole Envelopes and Observational Diagnostics}{arXiv}{2026}{2610.20709}
-\pubentry{2}{\myname, X. Shen et al.}{The THESAN-ZOOM project: clumpiness of high-redshift galaxies and its connection to bursty star formation}{arXiv}{2026}{2608.19308}
-\pubentry{3}{\myname, F. Jiang et al.}{Halo assembly bias in the early Universe: a clustering probe of the origin of the Little Red Dots}{MNRAS, accepted}{2026}{2603.15736}
-\pubentry{4}{\myname, T. Wang et al.}{SHAPE: I. A SOM-SED hybrid approach for efficient galaxy parameter estimation leveraging JWST}{A\&A}{2026}{2510.00187}
-\pubentry{5}{\myname, X. Shen et al.}{The THESAN-ZOOM project: star formation efficiency from giant molecular clouds to galactic scale in high-redshift starbursts}{MNRAS}{2025}{2505.05554}
+\pubentry{2}{\myname, F. Jiang et al.}{Halo assembly bias in the early Universe: a clustering probe of the origin of the Little Red Dots}{\journalref{10.1093/mnras/stag1712}{MNRAS 552, stag1712}}{2026}{2603.15736}
+\pubentry{3}{\myname, X. Shen et al.}{The THESAN-ZOOM project: clumpiness of high-redshift galaxies and its connection to bursty star formation}{arXiv}{2026}{2608.19308}
+\pubentry{4}{\myname, T. Wang et al.}{SHAPE: I. A SOM-SED hybrid approach for efficient galaxy parameter estimation leveraging JWST}{\journalref{10.1051/0004-6361/202555894}{A\&A 706, A277}}{2026}{2510.00187}
+\pubentry{5}{\myname, X. Shen et al.}{The THESAN-ZOOM project: star formation efficiency from giant molecular clouds to galactic scale in high-redshift starbursts}{\journalref{10.1093/mnras/staf1677}{MNRAS 544, 2675--2697}}{2025}{2505.05554}
 
+\newpage
 {\bf Contributing-author papers}\par
-\pubentry{6}{W. McClymont, V. Belokurov et al., including \myname}{Globular cluster abundance patterns inherited from giant molecular clouds}{arXiv}{2026}{2607.05509}
-\pubentry{7}{W. McClymont, S. Tacchella et al., including \myname}{The THESAN-ZOOM project: mystery N/O more --- uncovering the origin of peculiar chemical abundances and a not-so-fundamental metallicity relation at $3<z<12$}{MNRAS}{2026}{2507.08787}
-\pubentry{8}{X. Shen, R. Kannan et al., including \myname}{The THESAN-ZOOM project: star formation efficiencies in high-redshift galaxies}{MNRAS}{2026}{2503.01949}
+\pubentry{6}{E. Pizzati, J. F. Hennawi et al., including \myname}{BAQARO II: Reproducing Quasar Proximity Zones at $z\approx6$ with Stochastic Lightcurves}{arXiv}{2026}{2612.25312}
+\pubentry{7}{W. McClymont, V. Belokurov et al., including \myname}{Globular cluster abundance patterns inherited from giant molecular clouds}{arXiv}{2026}{2607.05509}
+\pubentry{8}{W. McClymont, S. Tacchella et al., including \myname}{The THESAN-ZOOM project: mystery N/O more --- uncovering the origin of peculiar chemical abundances and a not-so-fundamental metallicity relation at $3<z<12$}{\journalref{10.1093/mnras/stag016}{MNRAS 548, stag016}}{2026}{2507.08787}
+\pubentry{9}{X. Shen, R. Kannan et al., including \myname}{The THESAN-ZOOM project: star formation efficiencies in high-redshift galaxies}{\journalref{10.1093/mnras/staf2119}{MNRAS 545, staf2119}}{2026}{2503.01949}
 
 \end{rSection}
 
@@ -117,7 +120,7 @@ Contact: (+86) 13309023239
 
 
 {[2] Conference Talk, CSST annual meeting, Kunming, China} \\
-\textit{Introducing SHAPE: A SOM-SED Hybrid Approach for Efficient galaxy Parameter Estimation}   \hfill {\em 2025}
+\textit{Introducing SHAPE: A SOM-SED Hybrid Approach for Efficient Galaxy Parameter Estimation}   \hfill {\em 2025}
 
 {[3] Conference Poster, Sino-German conference on Galaxy Formation, Chengdu, China} \\
 \textit{Elevated star formation efficiency at high-$z$: from a giant molecular cloud perspective} \hfill {\em 2025}
@@ -134,13 +137,13 @@ Contact: (+86) 13309023239
 
 
 
-\begin{rSection}{Skills/Hobbies (* denotes extensively)} \itemsep -2pt
+\begin{rSection}{Skills and hobbies (* denotes extensive experience)} \itemsep -2pt
 \begin{tabular}{ @{} >{\bfseries}l @{\hspace{6ex}} l }
 Programming Languages &  Python*, C/C++, HTML \\
-Machine Learning Tools & SOM*, CNN, Random-Forest \\
-Language & Mandarin (Native), English (Proficient) \\
+Machine Learning Tools & SOM*, CNN, Random Forest \\
+Languages & Mandarin (native), English (proficient) \\
 Simulations &  \textit{Thesan-Zoom}*, \textit{LUMINA}*, \textit{ShinUchuu}, \textit{IllustrisTNG}, \textit{FIRE} \\
-Hobbies & cinema and photographing \\
+Hobbies & Cinema and photography \\
 \end{tabular}
 \end{rSection}
 

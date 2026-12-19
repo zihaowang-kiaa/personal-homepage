@@ -67,8 +67,8 @@
 % \printname is used to print the name as a page header
 \def \printname {
   \begingroup
-    \hfil{\MakeUppercase{\namesize\bf \@name}}\hfil
-    \nameskip\break
+    \centerline{\MakeUppercase{\namesize\bf \@name}}
+    \nameskip
   \endgroup
 }
 
@@ -76,9 +76,7 @@
 %	PRINT THE HEADING LINES
 %----------------------------------------------------------------------------------------
 
-\let\ori@document=\document
-\renewcommand{\document}{
-  \ori@document  % Begin document
+\AddToHook{begindocument/end}{
   \printname % Print the name specified with \name
   \@ifundefined{@addressone}{}{ % Print the first address if specified
     \printaddress{\@addressone}}

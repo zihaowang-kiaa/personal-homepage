@@ -20,7 +20,7 @@ class Page(HTMLParser):
             if identifier in self.ids: self.duplicates.append(identifier)
             self.ids.add(identifier)
         if tag == 'h1': self.h1 += 1
-        for key in ('src', 'href', 'poster', 'data-alt-src', 'data-original'):
+        for key in ('src', 'href', 'poster', 'data-alt-src', 'data-original', 'data-cv-blue', 'data-cv-red'):
             if attrs.get(key): self.refs.append(attrs[key])
         if attrs.get('style'):
             self.refs.extend(re.findall(r'url\([\'\"]?([^\)\'\"]+)', attrs['style']))
@@ -53,6 +53,20 @@ def main():
         for reference in page.refs: check(path, reference)
     for css in (root / 'assets/css').glob('*.css'):
         for reference in re.findall(r'url\([\'\"]?([^\)\'\"]+)', css.read_text()): check(css, reference)
+    publications = pages[root / 'pages/publications.html']
+    paper_ids = {key.removeprefix('arxiv-') for key in publications.ids if key.startswith('arxiv-')}
+    sources = root / 'docs/cv/source'
+    for name, pattern in (
+        ('cv_4.tex', r'(?m)^\\pubentry\b[^\n]*\{(\d{4}\.\d{4,5})\}\s*$'),
+        ('references.bib', r'(?im)^\s*eprint\s*=\s*[{"](\d{4}\.\d{4,5})[}"]'),
+    ):
+        entries = re.findall(pattern, (sources / name).read_text())
+        if len(entries) != len(set(entries)):
+            issues.append(f'{name}: duplicate arXiv entry')
+        for missing in sorted(paper_ids - set(entries)):
+            issues.append(f'{name}: missing arXiv:{missing}')
+        for missing in sorted(set(entries) - paper_ids):
+            issues.append(f'publications.html: missing #arxiv-{missing} listed in {name}')
     for issue in issues: print('ERROR', issue)
     print(f'{len(pages)} pages, {checked} local references, {len(issues)} errors')
     return bool(issues)

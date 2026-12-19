@@ -65,6 +65,7 @@
 }
 .tear-crop img { display: block; width: 100%; height: auto; }
 .paper-tear[aria-controls="project-1"] { --crop-width: 530%; --crop-y: -53%; }
+.paper-tear[aria-controls="baqaro-ii"] { --crop-width: 1420%; --crop-x: -45%; --crop-y: -52%; }
 .paper-tear[aria-controls="project-2"] { --crop-width: 850%; --crop-x: -91%; --crop-y: -40%; }
 .paper-tear[aria-controls="project-3"] { --crop-width: 1520%; --crop-x: -49%; --crop-y: -34%; }
 .paper-tear[aria-controls="project-4"] { --crop-width: 1180%; --crop-x: -34%; --crop-y: -24%; }

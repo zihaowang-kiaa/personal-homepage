@@ -42,16 +42,20 @@
                     n.max / 2 && (i.x -= .03 * o, i.y -= .03 * m), t = (n.max - l) / n.max, r.beginPath(),
                     r.lineWidth = t / 2, r.strokeStyle = "rgba(" + d.c + "," + (t + .2) + ")", r.moveTo(i.x,
                         i.y), r.lineTo(n.x, n.y), r.stroke()))
-        }), x(i)
+        });
+        if (!reduced.matches) frame = requestAnimationFrame(i);
+    }
+
+    function update() {
+        cancelAnimationFrame(frame);
+        if (visible && !document.hidden) frame = requestAnimationFrame(i);
     }
     var a, c, u, m = document.createElement("canvas"),
         d = t(),
         l = "c_n" + d.l,
         r = m.getContext("2d"),
-        x = window.requestAnimationFrame || window.webkitRequestAnimationFrame || window.mozRequestAnimationFrame ||
-        window.oRequestAnimationFrame || window.msRequestAnimationFrame || function (n) {
-            window.setTimeout(n, 1e3 / 45)
-        },
+        frame, visible = false,
+        reduced = window.matchMedia("(prefers-reduced-motion: reduce)"),
         w = Math.random,
         y = {
             x: null,
@@ -59,7 +63,7 @@
             max: 2e4
         };
     m.id = l, m.style.cssText = "position:fixed;top:0;left:0;z-index:" + d.z + ";opacity:" + d.o, e("body")[0].appendChild(
-        m), o(), window.onresize = o, window.onmousemove = function (n) {
+        m), o(), window.onmousemove = function (n) {
         n = n || window.event, y.x = n.clientX, y.y = n.clientY
     }, window.onmouseout = function () {
         y.x = null, y.y = null
@@ -77,7 +81,15 @@
             max: 6e3
         })
     }
-    u = s.concat([y]), setTimeout(function () {
-        i()
-    }, 100)
+    u = s.concat([y]);
+    window.addEventListener("resize", function () {
+        o();
+        update();
+    });
+    document.addEventListener("visibilitychange", update);
+    reduced.addEventListener("change", update);
+    new IntersectionObserver(function (entries) {
+        visible = entries[entries.length - 1].isIntersecting;
+        update();
+    }).observe(m);
 }();

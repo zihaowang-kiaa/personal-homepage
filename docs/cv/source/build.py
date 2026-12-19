@@ -17,7 +17,7 @@ def main():
         raise SystemExit("Install TeX Live or MacTeX with pdflatex to build the CV.")
 
     environment = os.environ.copy()
-    environment.setdefault("SOURCE_DATE_EPOCH", "1796342400")
+    environment.setdefault("SOURCE_DATE_EPOCH", "1797724800")
     environment["FORCE_SOURCE_DATE"] = "1"
     for palette in ("blue", "red"):
         build = repository / "output" / "build" / "cv" / palette
@@ -42,6 +42,10 @@ def main():
         destination = source.parent / f"{name}.pdf"
         shutil.copyfile(build / f"{name}.pdf", destination)
         print(destination.relative_to(repository))
+    red = source.parent / "Zihao_2026_red.pdf"
+    for copy in (source / "cv_4.pdf", source.parent / "Zihao_2026.pdf", repository / "Zihao_2026.pdf"):
+        shutil.copyfile(red, copy)
+        print(copy.relative_to(repository))
 
 
 if __name__ == "__main__":

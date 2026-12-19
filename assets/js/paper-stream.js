@@ -76,6 +76,14 @@
     time = (selected + lifetime / 2) % drops.length;
     draw();
   }
+  function openLinkedPaper() {
+    const card = document.getElementById(location.hash.slice(1))?.closest('.paper-card');
+    if (!card) return;
+    const index = drops.findIndex(drop => drop.getAttribute('aria-controls') === card.id);
+    if (index < 0) return;
+    step(index - selected);
+    card.scrollIntoView({ block: 'start', behavior: 'instant' });
+  }
   stage.querySelector('.paper-back').addEventListener('click', () => step(-1));
   stage.querySelector('.paper-forward').addEventListener('click', () => step(1));
   play.addEventListener('click', () => {
@@ -120,5 +128,7 @@
   new ResizeObserver(resize).observe(stream);
   exhibit.hidden = false;
   resize();
+  window.addEventListener('hashchange', openLinkedPaper);
+  openLinkedPaper();
   update();
 })();
